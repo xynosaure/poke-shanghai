@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-23T15:25:24Z",
-  "updated_at_shanghai": "2026-12-23 23:25 CST",
+  "updated_at": "2026-12-23T18:15:18Z",
+  "updated_at_shanghai": "2026-12-24 02:15 CST",
   "fx": {
-    "EUR_CNY": 7.1692,
-    "USD_CNY": 6.706455,
-    "USD_EUR": 0.935454,
+    "EUR_CNY": 7.1575,
+    "USD_CNY": 6.703034,
+    "USD_EUR": 0.936505,
     "source": "frankfurter",
-    "updated_at": "2026-12-23T15:25:25.129390Z"
+    "updated_at": "2026-12-23T18:15:19.105734Z"
   },
   "params": {
     "resale_fee_rate": 0.12,
@@ -161,7 +161,7 @@
       "raw_eur": 25.0,
       "raw_cny": 179,
       "psa10_eur": 58.0,
-      "psa10_cny": 416,
+      "psa10_cny": 415,
       "net_proceeds_raw_eur": 22.0,
       "net_proceeds_psa10_eur": 51.04,
       "max_buy_eur": 15.4,
@@ -179,7 +179,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs5bc-suicune-v.webp",
       "fallback_image": "assets/cards/cs5bc-suicune-v.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Suicune V CS5bC 156/128 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Suicune+V+CS5bC+156&LH_Sold=1&LH_Complete=1",
@@ -224,7 +224,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cs6ac-raikou-v",
@@ -244,15 +244,15 @@
         "Alt Art"
       ],
       "raw_eur": 22.0,
-      "raw_cny": 158,
+      "raw_cny": 157,
       "psa10_eur": 115.0,
-      "psa10_cny": 824,
+      "psa10_cny": 823,
       "net_proceeds_raw_eur": 19.36,
       "net_proceeds_psa10_eur": 101.2,
       "max_buy_eur": 13.55,
       "max_buy_cny": 97,
       "psa10_max_buy_eur": 70.84,
-      "psa10_max_buy_cny": 508,
+      "psa10_max_buy_cny": 507,
       "psa10_multiplier": 5.23,
       "psa10_ev_net_eur": 45.57,
       "psa10_ev_eur": 45.57,
@@ -264,7 +264,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs6ac-raikou-v.webp",
       "fallback_image": "assets/cards/cs6ac-raikou-v.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Raikou V CS6aC 156/131 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Raikou+V+CS6aC+156&LH_Sold=1&LH_Complete=1",
@@ -309,7 +309,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cs6ac-entei-v",
@@ -329,7 +329,7 @@
         "Alt Art"
       ],
       "raw_eur": 15.0,
-      "raw_cny": 108,
+      "raw_cny": 107,
       "psa10_eur": 48.0,
       "psa10_cny": 344,
       "net_proceeds_raw_eur": 13.2,
@@ -349,7 +349,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs6ac-entei-v.webp",
       "fallback_image": "assets/cards/cs6ac-entei-v.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Entei V CS6aC 154/131 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Entei+V+CS6aC+154&LH_Sold=1&LH_Complete=1",
@@ -394,7 +394,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cs5bc-lucario-vstar",
@@ -422,7 +422,7 @@
       "max_buy_eur": 9.86,
       "max_buy_cny": 71,
       "psa10_max_buy_eur": 33.88,
-      "psa10_max_buy_cny": 243,
+      "psa10_max_buy_cny": 242,
       "psa10_multiplier": 3.44,
       "psa10_ev_net_eur": 9.13,
       "psa10_ev_eur": 9.13,
@@ -434,7 +434,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cs5bc-lucario-vstar.webp",
       "fallback_image": "assets/cards/cs5bc-lucario-vstar.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Lucario VSTAR CS5bC 158/128 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Lucario+VSTAR+CS5bC+158&LH_Sold=1&LH_Complete=1",
@@ -479,7 +479,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cs6ac-zamazenta-v",
@@ -519,7 +519,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cs6ac-zamazenta-v.webp",
       "fallback_image": "assets/cards/cs6ac-zamazenta-v.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Zamazenta V CS6aC 157/131 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Zamazenta+V+CS6aC+157&LH_Sold=1&LH_Complete=1",
@@ -564,7 +564,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "151c-172-pikachu-gengar",
@@ -584,15 +584,15 @@
         "Gros Hit"
       ],
       "raw_eur": 1320.0,
-      "raw_cny": 9463,
+      "raw_cny": 9448,
       "psa10_eur": 2450.0,
-      "psa10_cny": 17565,
+      "psa10_cny": 17536,
       "net_proceeds_raw_eur": 1161.6,
       "net_proceeds_psa10_eur": 2156.0,
       "max_buy_eur": 813.12,
-      "max_buy_cny": 5829,
+      "max_buy_cny": 5820,
       "psa10_max_buy_eur": 1509.2,
-      "psa10_max_buy_cny": 10820,
+      "psa10_max_buy_cny": 10802,
       "psa10_multiplier": 1.86,
       "psa10_ev_net_eur": 1840.94,
       "psa10_ev_eur": 1840.94,
@@ -604,7 +604,7 @@
       "confidence": "Haute",
       "image": "assets/cards/151c-172-pikachu-gengar.webp",
       "fallback_image": "assets/cards/151c-172-pikachu-gengar.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Pikachu Gengar 172/151 151C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+Gengar+172%2F151+151C&LH_Sold=1&LH_Complete=1",
@@ -649,7 +649,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "151c-171-pikachu-hope",
@@ -669,15 +669,15 @@
         "Gros Hit"
       ],
       "raw_eur": 545.0,
-      "raw_cny": 3907,
+      "raw_cny": 3901,
       "psa10_eur": 1080.0,
-      "psa10_cny": 7743,
+      "psa10_cny": 7730,
       "net_proceeds_raw_eur": 479.6,
       "net_proceeds_psa10_eur": 950.4,
       "max_buy_eur": 335.72,
-      "max_buy_cny": 2407,
+      "max_buy_cny": 2403,
       "psa10_max_buy_eur": 665.28,
-      "psa10_max_buy_cny": 4770,
+      "psa10_max_buy_cny": 4762,
       "psa10_multiplier": 1.98,
       "psa10_ev_net_eur": 782.8,
       "psa10_ev_eur": 782.8,
@@ -689,7 +689,7 @@
       "confidence": "Haute",
       "image": "assets/cards/151c-171-pikachu-hope.webp",
       "fallback_image": "assets/cards/151c-171-pikachu-hope.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Pikachu Hope Psyduck 171/151 151C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+171%2F151+151C&LH_Sold=1&LH_Complete=1",
@@ -734,7 +734,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "151c-170-pikachu-journey",
@@ -754,15 +754,15 @@
         "Gros Hit"
       ],
       "raw_eur": 375.0,
-      "raw_cny": 2688,
+      "raw_cny": 2684,
       "psa10_eur": 820.0,
-      "psa10_cny": 5879,
+      "psa10_cny": 5869,
       "net_proceeds_raw_eur": 330.0,
       "net_proceeds_psa10_eur": 721.6,
       "max_buy_eur": 231.0,
-      "max_buy_cny": 1656,
+      "max_buy_cny": 1653,
       "psa10_max_buy_eur": 505.12,
-      "psa10_max_buy_cny": 3621,
+      "psa10_max_buy_cny": 3615,
       "psa10_multiplier": 2.19,
       "psa10_ev_net_eur": 573.87,
       "psa10_ev_eur": 573.87,
@@ -774,7 +774,7 @@
       "confidence": "Haute",
       "image": "assets/cards/151c-170-pikachu-journey.webp",
       "fallback_image": "assets/cards/151c-170-pikachu-journey.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Pikachu Journey 170/151 151C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+170%2F151+151C&LH_Sold=1&LH_Complete=1",
@@ -819,7 +819,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "151c-173-pikachu-gather",
@@ -839,15 +839,15 @@
         "Gros Hit"
       ],
       "raw_eur": 385.0,
-      "raw_cny": 2760,
+      "raw_cny": 2756,
       "psa10_eur": 980.0,
-      "psa10_cny": 7026,
+      "psa10_cny": 7014,
       "net_proceeds_raw_eur": 338.8,
       "net_proceeds_psa10_eur": 862.4,
       "max_buy_eur": 237.16,
-      "max_buy_cny": 1700,
+      "max_buy_cny": 1697,
       "psa10_max_buy_eur": 603.68,
-      "psa10_max_buy_cny": 4328,
+      "psa10_max_buy_cny": 4321,
       "psa10_multiplier": 2.55,
       "psa10_ev_net_eur": 668.93,
       "psa10_ev_eur": 668.93,
@@ -859,7 +859,7 @@
       "confidence": "Haute",
       "image": "assets/cards/151c-173-pikachu-gather.webp",
       "fallback_image": "assets/cards/151c-173-pikachu-gather.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Pikachu Gathering 173/151 151C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+173%2F151+151C&LH_Sold=1&LH_Complete=1",
@@ -904,7 +904,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cs4ac-173-umbreon-vmax",
@@ -924,15 +924,15 @@
         "Gros Hit"
       ],
       "raw_eur": 740.0,
-      "raw_cny": 5305,
+      "raw_cny": 5297,
       "psa10_eur": 1320.0,
-      "psa10_cny": 9463,
+      "psa10_cny": 9448,
       "net_proceeds_raw_eur": 651.2,
       "net_proceeds_psa10_eur": 1161.6,
       "max_buy_eur": 455.84,
-      "max_buy_cny": 3268,
+      "max_buy_cny": 3263,
       "psa10_max_buy_eur": 813.12,
-      "psa10_max_buy_cny": 5829,
+      "psa10_max_buy_cny": 5820,
       "psa10_multiplier": 1.78,
       "psa10_ev_net_eur": 989.15,
       "psa10_ev_eur": 989.15,
@@ -944,7 +944,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs4ac-173-umbreon-vmax.webp",
       "fallback_image": "assets/cards/cs4ac-173-umbreon-vmax.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Umbreon VMAX 173/132 CS4aC",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Umbreon+VMAX+173%2F132+CS4aC&LH_Sold=1&LH_Complete=1",
@@ -989,7 +989,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cs4bc-165-rayquaza-vmax",
@@ -1009,15 +1009,15 @@
         "Gros Hit"
       ],
       "raw_eur": 395.0,
-      "raw_cny": 2832,
+      "raw_cny": 2827,
       "psa10_eur": 560.0,
-      "psa10_cny": 4015,
+      "psa10_cny": 4008,
       "net_proceeds_raw_eur": 347.6,
       "net_proceeds_psa10_eur": 492.8,
       "max_buy_eur": 243.32,
-      "max_buy_cny": 1744,
+      "max_buy_cny": 1742,
       "psa10_max_buy_eur": 344.96,
-      "psa10_max_buy_cny": 2473,
+      "psa10_max_buy_cny": 2469,
       "psa10_multiplier": 1.42,
       "psa10_ev_net_eur": 432.23,
       "psa10_ev_eur": 432.23,
@@ -1029,7 +1029,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cs4bc-165-rayquaza-vmax.webp",
       "fallback_image": "assets/cards/cs4bc-165-rayquaza-vmax.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Rayquaza VMAX 165/132 CS4bC",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Rayquaza+VMAX+165%2F132+CS4bC&LH_Sold=1&LH_Complete=1",
@@ -1074,7 +1074,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cs6bc-150-giratina-v",
@@ -1094,15 +1094,15 @@
         "Gros Hit"
       ],
       "raw_eur": 250.0,
-      "raw_cny": 1792,
+      "raw_cny": 1789,
       "psa10_eur": 485.0,
-      "psa10_cny": 3477,
+      "psa10_cny": 3471,
       "net_proceeds_raw_eur": 220.0,
       "net_proceeds_psa10_eur": 426.8,
       "max_buy_eur": 154.0,
-      "max_buy_cny": 1104,
+      "max_buy_cny": 1102,
       "psa10_max_buy_eur": 298.76,
-      "psa10_max_buy_cny": 2142,
+      "psa10_max_buy_cny": 2138,
       "psa10_multiplier": 1.94,
       "psa10_ev_net_eur": 337.97,
       "psa10_ev_eur": 337.97,
@@ -1114,7 +1114,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs6bc-150-giratina-v.webp",
       "fallback_image": "assets/cards/cs6bc-150-giratina-v.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Giratina V 150/131 CS6bC",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Giratina+V+150%2F131+CS6bC&LH_Sold=1&LH_Complete=1",
@@ -1159,7 +1159,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "csv95c-234-sylveon-ex",
@@ -1179,15 +1179,15 @@
         "Gros Hit"
       ],
       "raw_eur": 155.0,
-      "raw_cny": 1111,
+      "raw_cny": 1109,
       "psa10_eur": 280.0,
-      "psa10_cny": 2007,
+      "psa10_cny": 2004,
       "net_proceeds_raw_eur": 136.4,
       "net_proceeds_psa10_eur": 246.4,
       "max_buy_eur": 95.48,
-      "max_buy_cny": 685,
+      "max_buy_cny": 683,
       "psa10_max_buy_eur": 172.48,
-      "psa10_max_buy_cny": 1237,
+      "psa10_max_buy_cny": 1235,
       "psa10_multiplier": 1.81,
       "psa10_ev_net_eur": 187.06,
       "psa10_ev_eur": 187.06,
@@ -1199,7 +1199,7 @@
       "confidence": "Haute",
       "image": "assets/cards/csv95c-234-sylveon-ex.webp",
       "fallback_image": "assets/cards/csv95c-234-sylveon-ex.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Sylveon ex 234/208 CSV9.5C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Sylveon+ex+234%2F208+CSV9.5C&LH_Sold=1&LH_Complete=1",
@@ -1244,7 +1244,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "svp-024-magikarp",
@@ -1266,13 +1266,13 @@
       "raw_eur": 62.0,
       "raw_cny": 444,
       "psa10_eur": 155.0,
-      "psa10_cny": 1111,
+      "psa10_cny": 1109,
       "net_proceeds_raw_eur": 54.56,
       "net_proceeds_psa10_eur": 136.4,
       "max_buy_eur": 38.19,
-      "max_buy_cny": 274,
+      "max_buy_cny": 273,
       "psa10_max_buy_eur": 95.48,
-      "psa10_max_buy_cny": 685,
+      "psa10_max_buy_cny": 683,
       "psa10_multiplier": 2.5,
       "psa10_ev_net_eur": 82.62,
       "psa10_ev_eur": 82.62,
@@ -1284,7 +1284,7 @@
       "confidence": "Haute",
       "image": "assets/cards/svp-024-magikarp.webp",
       "fallback_image": "assets/cards/svp-024-magikarp.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Magikarp 024/SV-P Promo AR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Magikarp+024%2FSV-P&LH_Sold=1&LH_Complete=1",
@@ -1329,7 +1329,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "svp-098-charmander",
@@ -1351,13 +1351,13 @@
       "raw_eur": 19.0,
       "raw_cny": 136,
       "psa10_eur": 135.0,
-      "psa10_cny": 968,
+      "psa10_cny": 966,
       "net_proceeds_raw_eur": 16.72,
       "net_proceeds_psa10_eur": 118.8,
       "max_buy_eur": 11.7,
       "max_buy_cny": 84,
       "psa10_max_buy_eur": 83.16,
-      "psa10_max_buy_cny": 596,
+      "psa10_max_buy_cny": 595,
       "psa10_multiplier": 7.11,
       "psa10_ev_net_eur": 55.95,
       "psa10_ev_eur": 55.95,
@@ -1369,7 +1369,7 @@
       "confidence": "Haute",
       "image": "assets/cards/svp-098-charmander.webp",
       "fallback_image": "assets/cards/svp-098-charmander.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Charmander 098/SV-P promo",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Charmander+098%2FSV-P&LH_Sold=1&LH_Complete=1",
@@ -1414,7 +1414,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cbb7c-307-mistys-psyduck",
@@ -1434,15 +1434,15 @@
         "Mid-Tier"
       ],
       "raw_eur": 130.0,
-      "raw_cny": 932,
+      "raw_cny": 930,
       "psa10_eur": 290.0,
-      "psa10_cny": 2079,
+      "psa10_cny": 2076,
       "net_proceeds_raw_eur": 114.4,
       "net_proceeds_psa10_eur": 255.2,
       "max_buy_eur": 80.08,
-      "max_buy_cny": 574,
+      "max_buy_cny": 573,
       "psa10_max_buy_eur": 178.64,
-      "psa10_max_buy_cny": 1281,
+      "psa10_max_buy_cny": 1279,
       "psa10_multiplier": 2.23,
       "psa10_ev_net_eur": 183.93,
       "psa10_ev_eur": 183.93,
@@ -1454,7 +1454,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cbb7c-307-mistys-psyduck.webp",
       "fallback_image": "assets/cards/cbb7c-307-mistys-psyduck.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Misty's Psyduck Gem Pack Vol 7 307 CBB7C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Misty%27s+Psyduck+Gem+Pack+307&LH_Sold=1&LH_Complete=1",
@@ -1499,7 +1499,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cbb3c-02-meowth",
@@ -1521,13 +1521,13 @@
       "raw_eur": 42.0,
       "raw_cny": 301,
       "psa10_eur": 135.0,
-      "psa10_cny": 968,
+      "psa10_cny": 966,
       "net_proceeds_raw_eur": 36.96,
       "net_proceeds_psa10_eur": 118.8,
       "max_buy_eur": 25.87,
       "max_buy_cny": 185,
       "psa10_max_buy_eur": 83.16,
-      "psa10_max_buy_cny": 596,
+      "psa10_max_buy_cny": 595,
       "psa10_multiplier": 3.21,
       "psa10_ev_net_eur": 64.1,
       "psa10_ev_eur": 64.1,
@@ -1539,7 +1539,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cbb3c-02-meowth.webp",
       "fallback_image": "assets/cards/cbb3c-02-meowth.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Meowth Gem Pack Vol 3 CBB3C 02 07/07",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Meowth+Gem+Pack+CBB3C&LH_Sold=1&LH_Complete=1",
@@ -1584,7 +1584,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "30thp-001-bulbasaur",
@@ -1606,13 +1606,13 @@
       "raw_eur": 11.0,
       "raw_cny": 79,
       "psa10_eur": 45.0,
-      "psa10_cny": 323,
+      "psa10_cny": 322,
       "net_proceeds_raw_eur": 9.68,
       "net_proceeds_psa10_eur": 39.6,
       "max_buy_eur": 6.78,
       "max_buy_cny": 49,
       "psa10_max_buy_eur": 27.72,
-      "psa10_max_buy_cny": 199,
+      "psa10_max_buy_cny": 198,
       "psa10_multiplier": 4.09,
       "psa10_ev_net_eur": 1.64,
       "psa10_ev_eur": 1.64,
@@ -1624,7 +1624,7 @@
       "confidence": "Haute",
       "image": "assets/cards/30thp-001-bulbasaur.webp",
       "fallback_image": "assets/cards/30thp-001-bulbasaur.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Bulbasaur 001/30TH-P 30th Anniversary Promo",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Bulbasaur+001%2F30TH-P&LH_Sold=1&LH_Complete=1",
@@ -1669,7 +1669,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "30thp-002-charmander",
@@ -1691,13 +1691,13 @@
       "raw_eur": 12.0,
       "raw_cny": 86,
       "psa10_eur": 52.0,
-      "psa10_cny": 373,
+      "psa10_cny": 372,
       "net_proceeds_raw_eur": 10.56,
       "net_proceeds_psa10_eur": 45.76,
       "max_buy_eur": 7.39,
       "max_buy_cny": 53,
       "psa10_max_buy_eur": 32.03,
-      "psa10_max_buy_cny": 230,
+      "psa10_max_buy_cny": 229,
       "psa10_multiplier": 4.33,
       "psa10_ev_net_eur": 5.99,
       "psa10_ev_eur": 5.99,
@@ -1709,7 +1709,7 @@
       "confidence": "Haute",
       "image": "assets/cards/30thp-002-charmander.webp",
       "fallback_image": "assets/cards/30thp-002-charmander.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Charmander 002/30TH-P 30th Anniversary Promo",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Charmander+002%2F30TH-P&LH_Sold=1&LH_Complete=1",
@@ -1754,7 +1754,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "30thp-003-squirtle",
@@ -1782,7 +1782,7 @@
       "max_buy_eur": 7.39,
       "max_buy_cny": 53,
       "psa10_max_buy_eur": 30.8,
-      "psa10_max_buy_cny": 221,
+      "psa10_max_buy_cny": 220,
       "psa10_multiplier": 4.17,
       "psa10_ev_net_eur": 4.85,
       "psa10_ev_eur": 4.85,
@@ -1794,7 +1794,7 @@
       "confidence": "Haute",
       "image": "assets/cards/30thp-003-squirtle.webp",
       "fallback_image": "assets/cards/30thp-003-squirtle.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Squirtle 003/30TH-P 30th Anniversary Promo",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Squirtle+003%2F30TH-P&LH_Sold=1&LH_Complete=1",
@@ -1839,7 +1839,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cbb2c-01-eevee",
@@ -1859,13 +1859,13 @@
         "Sous-cotées"
       ],
       "raw_eur": 28.0,
-      "raw_cny": 201,
+      "raw_cny": 200,
       "psa10_eur": 85.0,
-      "psa10_cny": 609,
+      "psa10_cny": 608,
       "net_proceeds_raw_eur": 24.64,
       "net_proceeds_psa10_eur": 74.8,
       "max_buy_eur": 17.25,
-      "max_buy_cny": 124,
+      "max_buy_cny": 123,
       "psa10_max_buy_eur": 52.36,
       "psa10_max_buy_cny": 375,
       "psa10_multiplier": 3.04,
@@ -1879,7 +1879,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cbb2c-01-eevee.webp",
       "fallback_image": "assets/cards/cbb2c-01-eevee.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Eevee Gem Pack Vol 2 CBB2C 01 15/15",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Eevee+Gem+Pack+Vol+2+01+15%2F15&LH_Sold=1&LH_Complete=1",
@@ -1924,7 +1924,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Illustration exclusive S-Chinese Gem Pack Vol.2 introuvable en japonais ou anglais ; abondante dans les classeurs à Shanghai autour de 100-130 ¥ mais recherchée à 28 €+ en Europe.",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cbb2c-07-leafeon",
@@ -1946,7 +1946,7 @@
       "raw_eur": 24.0,
       "raw_cny": 172,
       "psa10_eur": 75.0,
-      "psa10_cny": 538,
+      "psa10_cny": 537,
       "net_proceeds_raw_eur": 21.12,
       "net_proceeds_psa10_eur": 66.0,
       "max_buy_eur": 14.78,
@@ -1964,7 +1964,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cbb2c-07-leafeon.webp",
       "fallback_image": "assets/cards/cbb2c-07-leafeon.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Leafeon Gem Pack Vol 2 CBB2C 07 15/15",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Leafeon+Gem+Pack+Vol+2+07+15%2F15&LH_Sold=1&LH_Complete=1",
@@ -2009,7 +2009,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Évolition AR 100% exclusive Chine continentale (CBB2C). Décote locale importante face à Nymphali/Noctali alors que les collectionneurs EU complètent le set d'Évolitions Gem Pack.",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cbb2c-09-sylveon",
@@ -2029,15 +2029,15 @@
         "Sous-cotées"
       ],
       "raw_eur": 68.0,
-      "raw_cny": 488,
+      "raw_cny": 487,
       "psa10_eur": 145.0,
-      "psa10_cny": 1040,
+      "psa10_cny": 1038,
       "net_proceeds_raw_eur": 59.84,
       "net_proceeds_psa10_eur": 127.6,
       "max_buy_eur": 41.89,
       "max_buy_cny": 300,
       "psa10_max_buy_eur": 89.32,
-      "psa10_max_buy_cny": 640,
+      "psa10_max_buy_cny": 639,
       "psa10_multiplier": 2.13,
       "psa10_ev_net_eur": 79.03,
       "psa10_ev_eur": 79.03,
@@ -2049,7 +2049,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cbb2c-09-sylveon.webp",
       "fallback_image": "assets/cards/cbb2c-09-sylveon.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Sylveon Gem Pack Vol 2 CBB2C 09 15/15",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Sylveon+Gem+Pack+Vol+2+09+15%2F15&LH_Sold=1&LH_Complete=1",
@@ -2094,7 +2094,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Hit majeur de Gem Pack Vol.2 exclusif S-Chinese : prime d'exportation très forte en France/EU et multiplicateur PSA 10 supérieur à x2.1 grâce à la qualité d'impression japonaise des cartes S-CN.",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cbb3c-03-gengar",
@@ -2114,15 +2114,15 @@
         "Sous-cotées"
       ],
       "raw_eur": 82.0,
-      "raw_cny": 588,
+      "raw_cny": 587,
       "psa10_eur": 175.0,
-      "psa10_cny": 1255,
+      "psa10_cny": 1253,
       "net_proceeds_raw_eur": 72.16,
       "net_proceeds_psa10_eur": 154.0,
       "max_buy_eur": 50.51,
       "max_buy_cny": 362,
       "psa10_max_buy_eur": 107.8,
-      "psa10_max_buy_cny": 773,
+      "psa10_max_buy_cny": 772,
       "psa10_multiplier": 2.13,
       "psa10_ev_net_eur": 101.14,
       "psa10_ev_eur": 101.14,
@@ -2134,7 +2134,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cbb3c-03-gengar.webp",
       "fallback_image": "assets/cards/cbb3c-03-gengar.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Gengar Gem Pack Vol 3 CBB3C 03 07/07",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Gengar+Gem+Pack+Vol+3+CBB3C&LH_Sold=1&LH_Complete=1",
@@ -2179,7 +2179,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Artwork Ectoplasma exclusif Gem Pack Vol.3 : demande occidentale explosive sur les cartes Gengar exclusives S-CN, rotation rapide sur eBay EU et excellent candidat au grading PSA 10.",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "cbb3c-15-ceruledge",
@@ -2201,13 +2201,13 @@
       "raw_eur": 24.0,
       "raw_cny": 172,
       "psa10_eur": 72.0,
-      "psa10_cny": 516,
+      "psa10_cny": 515,
       "net_proceeds_raw_eur": 21.12,
       "net_proceeds_psa10_eur": 63.36,
       "max_buy_eur": 14.78,
       "max_buy_cny": 106,
       "psa10_max_buy_eur": 44.35,
-      "psa10_max_buy_cny": 318,
+      "psa10_max_buy_cny": 317,
       "psa10_multiplier": 3.0,
       "psa10_ev_net_eur": 21.68,
       "psa10_ev_eur": 21.68,
@@ -2219,7 +2219,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cbb3c-15-ceruledge.webp",
       "fallback_image": "assets/cards/cbb3c-15-ceruledge.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Ceruledge Gem Pack Vol 3 CBB3C 15 07/07",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Ceruledge+Gem+Pack+Vol+3+CBB3C&LH_Sold=1&LH_Complete=1",
@@ -2264,7 +2264,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Ticket d'entrée bas (< 110 ¥ en boutique à Shanghai) pour une AR exclusive très esthétique dont le ratio PSA 10 / Raw dépasse x3.0 en Europe.",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     },
     {
       "id": "svp-001-pikachu-gym",
@@ -2284,15 +2284,15 @@
         "Sous-cotées"
       ],
       "raw_eur": 34.0,
-      "raw_cny": 244,
+      "raw_cny": 243,
       "psa10_eur": 95.0,
-      "psa10_cny": 681,
+      "psa10_cny": 680,
       "net_proceeds_raw_eur": 29.92,
       "net_proceeds_psa10_eur": 83.6,
       "max_buy_eur": 20.94,
       "max_buy_cny": 150,
       "psa10_max_buy_eur": 58.52,
-      "psa10_max_buy_cny": 420,
+      "psa10_max_buy_cny": 419,
       "psa10_multiplier": 2.79,
       "psa10_ev_net_eur": 38.38,
       "psa10_ev_eur": 38.38,
@@ -2304,7 +2304,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/svp-001-pikachu-gym.webp",
       "fallback_image": "assets/cards/svp-001-pikachu-gym.svg",
-      "image_status": "webp_custom",
+      "image_status": "webp_cached",
       "search_query": "Pokemon S-Chinese Pikachu Gym Promo 001/SV-P",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+Gym+Promo+001%2FSV-P&LH_Sold=1&LH_Complete=1",
@@ -2349,7 +2349,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Première promo numérotée du bloc SV-P distribuée uniquement dans les Pokémon Card Gyms chinois (Cloud Nine / Wujiaochang). Offre quasi nulle en Europe hors import direct.",
-      "updated_at": "2026-12-23T15:25:24Z"
+      "updated_at": "2026-12-23T18:15:18Z"
     }
   ]
 }
