@@ -1188,7 +1188,7 @@
       out.innerHTML = `
         <div class="verdict-card verdict-${isOk ? 'buy' : 'pass'}" style="padding: 12px;">
           <div class="verdict-banner" style="margin-bottom: 8px;">
-            <span class="verdict-label" style="font-size: 15px;">${isOk ? 'OK — BON PRIX' : 'ALBATAR IL A FUMÉ'}</span>
+            <span class="verdict-label" style="font-size: 15px;">${isOk ? 'GOOOO ACHÈTE' : 'ALBATAR IL A FUMÉ'}</span>
           </div>
           <div class="verdict-grid" style="margin-bottom: 0;">
             <div class="metric-box" style="padding: 8px;">
@@ -1437,7 +1437,7 @@
       verdictEl.className = `verdict-card verdict-${isOk ? 'buy' : 'pass'}`;
       verdictEl.innerHTML = `
         <div class="verdict-banner">
-          <span class="verdict-label">${isOk ? 'OK — BON PRIX' : 'ALBATAR IL A FUMÉ'}</span>
+          <span class="verdict-label">${isOk ? 'GOOOO ACHÈTE' : 'ALBATAR IL A FUMÉ'}</span>
         </div>
 
         <div class="verdict-grid">
