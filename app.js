@@ -39,6 +39,16 @@
   const DEFAULT_FX_EUR_CNY = 7.17;
   const DEFAULT_GRADING_COST_EUR = 28; // Coût moyen grading PSA + port A/R si non fourni par data.json
 
+  const JIHUANSHE_IMAGES = {
+    'cs6ac-raikou-v': './assets/jihuanshe/cs6ac-raikou-v.webp',
+    'cs5bc-lucario-vstar': './assets/jihuanshe/cs5bc-lucario-vstar.webp',
+    'cs5bc-suicune-v': './assets/jihuanshe/cs5bc-suicune-v.webp',
+    'cs6ac-entei-v': './assets/jihuanshe/cs6ac-entei-v.webp',
+    'cs6ac-zamazenta-v': './assets/jihuanshe/cs6ac-zamazenta-v.webp',
+    'svp-001-pikachu-gym': './assets/jihuanshe/svp-001-pikachu-gym.webp',
+    'cbb3c-15-ceruledge': './assets/jihuanshe/cbb3c-15-ceruledge.webp'
+  };
+
   const FALLBACK_SPOTS = [
     {
       id: 'baimixiangxie',
@@ -56,19 +66,19 @@
       negotiation_tip: 'Négociation directe possible (-5% à -12% via Alipay/WeChat Pay sur achats groupés de singles raw).'
     },
     {
-      id: 'cloud-nine-gym',
-      name: 'Pokémon Card Gym – Cloud Nine / Longemont (龙之梦)',
-      name_cn: '龙之梦宝可梦卡牌道馆',
-      district: 'Changning',
-      metro: 'Zhongshan Park (Ligne 2/3/4)',
-      type: 'Official Pokémon Card Gym',
-      address_cn: '上海市长宁区长宁路1018号 龙之梦城市生活中心3楼红中庭 宝可梦卡牌道馆',
-      address_en: '3F Red Atrium, 1018 Changning Road',
-      lat: 31.2218,
-      lng: 121.4172,
-      maps_query: '龙之梦城市生活中心 上海市长宁区长宁路1018号',
-      highlights: 'Gym officiel Pokémon Shanghai (3F Red Atrium) : événements officiels, promos Gym SV-P, produits scellés au MSRP et communauté locale active pour échanges/achats.',
-      negotiation_tip: "Prix fixes en caisse officielle ; excellentes opportunités d'échanges/achats avec les joueurs autour des tables."
+      id: 'm3-card-club',
+      name: 'M3 Card Club',
+      name_cn: 'M3 Card Club',
+      district: "Jing'an",
+      metro: 'Zhongxing Road (Ligne 8)',
+      type: 'Card Club & High-End Singles',
+      address_cn: '上海市静安区宝昌路825-1号 M3 Card Club',
+      address_en: "825-1 Baochang Road, Jing'an",
+      lat: 31.2528,
+      lng: 121.4651,
+      maps_query: '上海市静安区宝昌路825-1号 M3 Card Club',
+      highlights: 'Club spécialisé fréquenté par les collectionneurs et graders shanghaïens : belles vitrines Alt Art, 151 Collect exclusives et cartes raw triées.',
+      negotiation_tip: 'Inspecter le centrage et le whitening sous lampe avant achat pour maximiser le hit rate PSA 10.'
     },
     {
       id: 'bailian-zx',
@@ -84,36 +94,6 @@
       maps_query: '百联ZX创趣场 上海市黄浦区南京东路340号',
       highlights: 'Centre commercial 100% ACG sur Nanjing Road East (à 10 min à pied de Baimixiangxie). Plusieurs étages avec corners TCG, vitrines singles premium et mystery packs.',
       negotiation_tip: "Loyers élevés = prix affichés souvent +10-15% au-dessus de Baimixiangxie ; toujours vérifier le plafond d'achat ¥ avant de payer."
-    },
-    {
-      id: 'wujiaochang-wanda',
-      name: 'Pokémon Card Gym – Wujiaochang Wanda (五角场万达)',
-      name_cn: '五角场万达宝可梦卡牌道馆',
-      district: 'Yangpu',
-      metro: 'Wujiaochang (Ligne 10)',
-      type: 'Official Pokémon Card Gym',
-      address_cn: '上海市杨浦区淞沪路77号 五角场万达广场B1层 宝可梦卡牌道馆',
-      address_en: 'B1, 77 Songhu Road, Yangpu',
-      lat: 31.3036,
-      lng: 121.5144,
-      maps_query: '五角场万达广场 上海市杨浦区淞沪路77号',
-      highlights: 'Second grand Gym officiel de Shanghai (niveau B1), quartier universitaire Fudan/Tongji : forte rotation de promos Gym Battle et tournois quotidiens.',
-      negotiation_tip: 'Idéal pour sourcer des promos Gym SV-P fraîches et des cartes Gem Pack auprès des joueurs locaux.'
-    },
-    {
-      id: 'm3-card-club',
-      name: 'M3 Card Club',
-      name_cn: 'M3 Card Club',
-      district: "Jing'an",
-      metro: 'Zhongxing Road (Ligne 8)',
-      type: 'Card Club & High-End Singles',
-      address_cn: '上海市静安区宝昌路825-1号 M3 Card Club',
-      address_en: "825-1 Baochang Road, Jing'an",
-      lat: 31.2528,
-      lng: 121.4651,
-      maps_query: '上海市静安区宝昌路825-1号 M3 Card Club',
-      highlights: 'Club spécialisé fréquenté par les collectionneurs et graders shanghaïens : belles vitrines Alt Art, 151 Collect exclusives et cartes raw triées.',
-      negotiation_tip: 'Inspecter le centrage et le whitening sous lampe avant achat pour maximiser le hit rate PSA 10.'
     },
     {
       id: 'jingan-joy-city',
@@ -144,6 +124,36 @@
       maps_query: '上海环球港 上海市普陀区中山北路3300号',
       highlights: '',
       negotiation_tip: ''
+    },
+    {
+      id: 'cloud-nine-gym',
+      name: 'Pokémon Card Gym – Cloud Nine / Longemont (龙之梦)',
+      name_cn: '龙之梦宝可梦卡牌道馆',
+      district: 'Changning',
+      metro: 'Zhongshan Park (Ligne 2/3/4)',
+      type: 'Official Pokémon Card Gym',
+      address_cn: '上海市长宁区长宁路1018号 龙之梦城市生活中心3楼红中庭 宝可梦卡牌道馆',
+      address_en: '3F Red Atrium, 1018 Changning Road',
+      lat: 31.2218,
+      lng: 121.4172,
+      maps_query: '龙之梦城市生活中心 上海市长宁区长宁路1018号',
+      highlights: 'Gym officiel Pokémon Shanghai (3F Red Atrium) : événements officiels, promos Gym SV-P, produits scellés au MSRP et communauté locale active pour échanges/achats.',
+      negotiation_tip: "Prix fixes en caisse officielle ; excellentes opportunités d'échanges/achats avec les joueurs autour des tables."
+    },
+    {
+      id: 'wujiaochang-wanda',
+      name: 'Pokémon Card Gym – Wujiaochang Wanda (五角场万达)',
+      name_cn: '五角场万达宝可梦卡牌道馆',
+      district: 'Yangpu',
+      metro: 'Wujiaochang (Ligne 10)',
+      type: 'Official Pokémon Card Gym',
+      address_cn: '上海市杨浦区淞沪路77号 五角场万达广场B1层 宝可梦卡牌道馆',
+      address_en: 'B1, 77 Songhu Road, Yangpu',
+      lat: 31.3036,
+      lng: 121.5144,
+      maps_query: '五角场万达广场 上海市杨浦区淞沪路77号',
+      highlights: 'Second grand Gym officiel de Shanghai (niveau B1), quartier universitaire Fudan/Tongji : forte rotation de promos Gym Battle et tournois quotidiens.',
+      negotiation_tip: 'Idéal pour sourcer des promos Gym SV-P fraîches et des cartes Gem Pack auprès des joueurs locaux.'
     }
   ];
 
@@ -1116,6 +1126,7 @@
 
       <!-- Boutons d'action -->
       <div class="modal-actions-grid">
+        ${JIHUANSHE_IMAGES[card.id] ? '<button type="button" class="btn btn-primary btn-full" id="modal-jihuanshe-btn">Voir prix Chine (集换社)</button>' : ''}
         <button type="button" class="btn btn-secondary" id="modal-copy-query-btn">Copier la recherche</button>
         <button type="button" class="btn btn-blue" id="modal-open-check-btn">Tester dans Check</button>
       </div>
@@ -1141,6 +1152,22 @@
     const zoomBtn = document.getElementById('detail-zoom-trigger');
     if (zoomBtn) {
       zoomBtn.addEventListener('click', () => openZoomOverlay(card));
+    }
+
+    const jhsBtn = document.getElementById('modal-jihuanshe-btn');
+    if (jhsBtn && JIHUANSHE_IMAGES[card.id]) {
+      jhsBtn.addEventListener('click', () => {
+        const overlay = document.getElementById('zoom-overlay');
+        const img = document.getElementById('zoom-img');
+        const caption = document.getElementById('zoom-caption');
+        if (!overlay || !img) return;
+        img.dataset.fallbackApplied = '1';
+        img.src = JIHUANSHE_IMAGES[card.id];
+        img.alt = `Jihuanshe — ${card.name_fr}`;
+        if (caption) caption.textContent = `Cote Chine (集换社) — ${card.name_cn}`;
+        overlay.classList.remove('hidden');
+        document.body.classList.add('modal-open');
+      });
     }
 
     const copyBtn = document.getElementById('modal-copy-query-btn');

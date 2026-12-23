@@ -1,5 +1,5 @@
 /* Service Worker — Pokémon SH Arbitrage (Zero CDN / Offline-First Shanghai PWA) */
-const CACHE_NAME = 'pkm-sh-v11';
+const CACHE_NAME = 'pkm-sh-v13';
 const DATA_TIMEOUT_MS = 3000;
 
 const CARD_IDS = [
@@ -70,7 +70,17 @@ const CARD_ASSETS = [
   './assets/cards/cbb3c-15-ceruledge.webp',
   './assets/cards/svp-001-pikachu-gym.webp'
 ];
-const PRECACHE_URLS = [...CORE_ASSETS, ...CARD_ASSETS];
+const JIHUANSHE_ASSETS = [
+  './assets/jihuanshe/cs6ac-raikou-v.webp',
+  './assets/jihuanshe/cs5bc-lucario-vstar.webp',
+  './assets/jihuanshe/cs5bc-suicune-v.webp',
+  './assets/jihuanshe/cs6ac-entei-v.webp',
+  './assets/jihuanshe/cs6ac-zamazenta-v.webp',
+  './assets/jihuanshe/svp-001-pikachu-gym.webp',
+  './assets/jihuanshe/cbb3c-15-ceruledge.webp'
+];
+
+const PRECACHE_URLS = [...CORE_ASSETS, ...CARD_ASSETS, ...JIHUANSHE_ASSETS];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
