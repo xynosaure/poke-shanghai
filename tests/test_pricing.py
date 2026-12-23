@@ -266,13 +266,13 @@ class TestListingFilters(unittest.TestCase):
 
 
 class TestPriceCardAndWatchlistContract(unittest.TestCase):
-    def test_watchlist_contains_26_cards_and_5_spots(self) -> None:
+    def test_watchlist_contains_26_cards_and_7_spots(self) -> None:
         watchlist_path = _PROJECT_ROOT / "watchlist.json"
         with watchlist_path.open("r", encoding="utf-8") as handle:
             data = json.load(handle)
 
         self.assertEqual(data["schema_version"], "1.0.0")
-        self.assertEqual(len(data["spots"]), 5)
+        self.assertEqual(len(data["spots"]), 7)
         self.assertEqual(len(data["cards"]), 26)
         self.assertEqual(sum(1 for c in data["cards"] if c["is_discovery"]), 6)
 

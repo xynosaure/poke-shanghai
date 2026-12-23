@@ -106,6 +106,38 @@
       "maps_query": "上海市静安区宝昌路825-1号 M3 Card Club",
       "highlights": "Club spécialisé fréquenté par les collectionneurs et graders shanghaïens : belles vitrines Alt Art, 151 Collect exclusives et cartes raw triées.",
       "negotiation_tip": "Inspecter le centrage et le whitening sous lampe avant achat pour maximiser le hit rate PSA 10."
+    },
+    {
+      "id": "jingan-joy-city",
+      "name": "Jing'an Joy City (上海静安大悦城)",
+      "name_cn": "上海静安大悦城",
+      "district": "Jing'an",
+      "metro": "Qufu Road (Ligne 8/12)",
+      "type": "ACG Mall & Collectibles",
+      "address_cn": "上海市静安区西藏北路166号 上海静安大悦城",
+      "didi_text": "上海市静安区西藏北路166号 上海静安大悦城",
+      "address_en": "166 Xizang North Road, Jing'an",
+      "lat": 31.2444,
+      "lng": 121.4724,
+      "maps_query": "上海静安大悦城 上海市静安区西藏北路166号",
+      "highlights": "",
+      "negotiation_tip": ""
+    },
+    {
+      "id": "global-harbor",
+      "name": "Global Harbor (上海环球港)",
+      "name_cn": "上海环球港",
+      "district": "Putuo",
+      "metro": "Jinshajiang Road (Ligne 3/4/13)",
+      "type": "Mega Mall & Pop-ups",
+      "address_cn": "上海市普陀区中山北路3300号 上海环球港",
+      "didi_text": "上海市普陀区中山北路3300号 上海环球港",
+      "address_en": "3300 North Zhongshan Road, Putuo",
+      "lat": 31.2342,
+      "lng": 121.4079,
+      "maps_query": "上海环球港 上海市普陀区中山北路3300号",
+      "highlights": "",
+      "negotiation_tip": ""
     }
   ],
   "cards": [
@@ -147,7 +179,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs5bc-suicune-v.webp",
       "fallback_image": "assets/cards/cs5bc-suicune-v.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Suicune V CS5bC 156/128 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Suicune+V+CS5bC+156&LH_Sold=1&LH_Complete=1",
@@ -232,7 +264,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs6ac-raikou-v.webp",
       "fallback_image": "assets/cards/cs6ac-raikou-v.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Raikou V CS6aC 156/131 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Raikou+V+CS6aC+156&LH_Sold=1&LH_Complete=1",
@@ -317,7 +349,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs6ac-entei-v.webp",
       "fallback_image": "assets/cards/cs6ac-entei-v.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Entei V CS6aC 154/131 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Entei+V+CS6aC+154&LH_Sold=1&LH_Complete=1",
@@ -402,7 +434,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cs5bc-lucario-vstar.webp",
       "fallback_image": "assets/cards/cs5bc-lucario-vstar.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Lucario VSTAR CS5bC 158/128 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Lucario+VSTAR+CS5bC+158&LH_Sold=1&LH_Complete=1",
@@ -487,7 +519,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cs6ac-zamazenta-v.webp",
       "fallback_image": "assets/cards/cs6ac-zamazenta-v.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Zamazenta V CS6aC 157/131 SAR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Zamazenta+V+CS6aC+157&LH_Sold=1&LH_Complete=1",
@@ -572,7 +604,7 @@
       "confidence": "Haute",
       "image": "assets/cards/151c-172-pikachu-gengar.webp",
       "fallback_image": "assets/cards/151c-172-pikachu-gengar.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Pikachu Gengar 172/151 151C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+Gengar+172%2F151+151C&LH_Sold=1&LH_Complete=1",
@@ -657,7 +689,7 @@
       "confidence": "Haute",
       "image": "assets/cards/151c-171-pikachu-hope.webp",
       "fallback_image": "assets/cards/151c-171-pikachu-hope.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Pikachu Hope Psyduck 171/151 151C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+171%2F151+151C&LH_Sold=1&LH_Complete=1",
@@ -742,7 +774,7 @@
       "confidence": "Haute",
       "image": "assets/cards/151c-170-pikachu-journey.webp",
       "fallback_image": "assets/cards/151c-170-pikachu-journey.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Pikachu Journey 170/151 151C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+170%2F151+151C&LH_Sold=1&LH_Complete=1",
@@ -827,7 +859,7 @@
       "confidence": "Haute",
       "image": "assets/cards/151c-173-pikachu-gather.webp",
       "fallback_image": "assets/cards/151c-173-pikachu-gather.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Pikachu Gathering 173/151 151C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+173%2F151+151C&LH_Sold=1&LH_Complete=1",
@@ -912,7 +944,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs4ac-173-umbreon-vmax.webp",
       "fallback_image": "assets/cards/cs4ac-173-umbreon-vmax.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Umbreon VMAX 173/132 CS4aC",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Umbreon+VMAX+173%2F132+CS4aC&LH_Sold=1&LH_Complete=1",
@@ -997,7 +1029,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cs4bc-165-rayquaza-vmax.webp",
       "fallback_image": "assets/cards/cs4bc-165-rayquaza-vmax.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Rayquaza VMAX 165/132 CS4bC",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Rayquaza+VMAX+165%2F132+CS4bC&LH_Sold=1&LH_Complete=1",
@@ -1082,7 +1114,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cs6bc-150-giratina-v.webp",
       "fallback_image": "assets/cards/cs6bc-150-giratina-v.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Giratina V 150/131 CS6bC",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Giratina+V+150%2F131+CS6bC&LH_Sold=1&LH_Complete=1",
@@ -1167,7 +1199,7 @@
       "confidence": "Haute",
       "image": "assets/cards/csv95c-234-sylveon-ex.webp",
       "fallback_image": "assets/cards/csv95c-234-sylveon-ex.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Sylveon ex 234/208 CSV9.5C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Sylveon+ex+234%2F208+CSV9.5C&LH_Sold=1&LH_Complete=1",
@@ -1252,7 +1284,7 @@
       "confidence": "Haute",
       "image": "assets/cards/svp-024-magikarp.webp",
       "fallback_image": "assets/cards/svp-024-magikarp.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Magikarp 024/SV-P Promo AR",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Magikarp+024%2FSV-P&LH_Sold=1&LH_Complete=1",
@@ -1337,7 +1369,7 @@
       "confidence": "Haute",
       "image": "assets/cards/svp-098-charmander.webp",
       "fallback_image": "assets/cards/svp-098-charmander.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Charmander 098/SV-P promo",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Charmander+098%2FSV-P&LH_Sold=1&LH_Complete=1",
@@ -1422,7 +1454,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cbb7c-307-mistys-psyduck.webp",
       "fallback_image": "assets/cards/cbb7c-307-mistys-psyduck.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Misty's Psyduck Gem Pack Vol 7 307 CBB7C",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Misty%27s+Psyduck+Gem+Pack+307&LH_Sold=1&LH_Complete=1",
@@ -1507,7 +1539,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cbb3c-02-meowth.webp",
       "fallback_image": "assets/cards/cbb3c-02-meowth.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Meowth Gem Pack Vol 3 CBB3C 02 07/07",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Meowth+Gem+Pack+CBB3C&LH_Sold=1&LH_Complete=1",
@@ -1592,7 +1624,7 @@
       "confidence": "Haute",
       "image": "assets/cards/30thp-001-bulbasaur.webp",
       "fallback_image": "assets/cards/30thp-001-bulbasaur.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Bulbasaur 001/30TH-P 30th Anniversary Promo",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Bulbasaur+001%2F30TH-P&LH_Sold=1&LH_Complete=1",
@@ -1677,7 +1709,7 @@
       "confidence": "Haute",
       "image": "assets/cards/30thp-002-charmander.webp",
       "fallback_image": "assets/cards/30thp-002-charmander.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Charmander 002/30TH-P 30th Anniversary Promo",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Charmander+002%2F30TH-P&LH_Sold=1&LH_Complete=1",
@@ -1762,7 +1794,7 @@
       "confidence": "Haute",
       "image": "assets/cards/30thp-003-squirtle.webp",
       "fallback_image": "assets/cards/30thp-003-squirtle.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Squirtle 003/30TH-P 30th Anniversary Promo",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Squirtle+003%2F30TH-P&LH_Sold=1&LH_Complete=1",
@@ -1847,7 +1879,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cbb2c-01-eevee.webp",
       "fallback_image": "assets/cards/cbb2c-01-eevee.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Eevee Gem Pack Vol 2 CBB2C 01 15/15",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Eevee+Gem+Pack+Vol+2+01+15%2F15&LH_Sold=1&LH_Complete=1",
@@ -1932,7 +1964,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cbb2c-07-leafeon.webp",
       "fallback_image": "assets/cards/cbb2c-07-leafeon.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Leafeon Gem Pack Vol 2 CBB2C 07 15/15",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Leafeon+Gem+Pack+Vol+2+07+15%2F15&LH_Sold=1&LH_Complete=1",
@@ -2017,7 +2049,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cbb2c-09-sylveon.webp",
       "fallback_image": "assets/cards/cbb2c-09-sylveon.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Sylveon Gem Pack Vol 2 CBB2C 09 15/15",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Sylveon+Gem+Pack+Vol+2+09+15%2F15&LH_Sold=1&LH_Complete=1",
@@ -2102,7 +2134,7 @@
       "confidence": "Haute",
       "image": "assets/cards/cbb3c-03-gengar.webp",
       "fallback_image": "assets/cards/cbb3c-03-gengar.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Gengar Gem Pack Vol 3 CBB3C 03 07/07",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Gengar+Gem+Pack+Vol+3+CBB3C&LH_Sold=1&LH_Complete=1",
@@ -2187,7 +2219,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/cbb3c-15-ceruledge.webp",
       "fallback_image": "assets/cards/cbb3c-15-ceruledge.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Ceruledge Gem Pack Vol 3 CBB3C 15 07/07",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Ceruledge+Gem+Pack+Vol+3+CBB3C&LH_Sold=1&LH_Complete=1",
@@ -2272,7 +2304,7 @@
       "confidence": "Moyenne",
       "image": "assets/cards/svp-001-pikachu-gym.webp",
       "fallback_image": "assets/cards/svp-001-pikachu-gym.svg",
-      "image_status": "webp_cached",
+      "image_status": "webp_custom",
       "search_query": "Pokemon S-Chinese Pikachu Gym Promo 001/SV-P",
       "links": {
         "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+Gym+Promo+001%2FSV-P&LH_Sold=1&LH_Complete=1",

@@ -85,6 +85,38 @@
       "maps_query": "上海市静安区宝昌路825-1号 M3 Card Club",
       "highlights": "Club spécialisé fréquenté par les collectionneurs et graders shanghaïens : belles vitrines Alt Art, 151 Collect exclusives et cartes raw triées.",
       "negotiation_tip": "Inspecter le centrage et le whitening sous lampe avant achat pour maximiser le hit rate PSA 10."
+    },
+    {
+      "id": "jingan-joy-city",
+      "name": "Jing'an Joy City (上海静安大悦城)",
+      "name_cn": "上海静安大悦城",
+      "district": "Jing'an",
+      "metro": "Qufu Road (Ligne 8/12)",
+      "type": "ACG Mall & Collectibles",
+      "address_cn": "上海市静安区西藏北路166号 上海静安大悦城",
+      "didi_text": "上海市静安区西藏北路166号 上海静安大悦城",
+      "address_en": "166 Xizang North Road, Jing'an",
+      "lat": 31.2444,
+      "lng": 121.4724,
+      "maps_query": "上海静安大悦城 上海市静安区西藏北路166号",
+      "highlights": "",
+      "negotiation_tip": ""
+    },
+    {
+      "id": "global-harbor",
+      "name": "Global Harbor (上海环球港)",
+      "name_cn": "上海环球港",
+      "district": "Putuo",
+      "metro": "Jinshajiang Road (Ligne 3/4/13)",
+      "type": "Mega Mall & Pop-ups",
+      "address_cn": "上海市普陀区中山北路3300号 上海环球港",
+      "didi_text": "上海市普陀区中山北路3300号 上海环球港",
+      "address_en": "3300 North Zhongshan Road, Putuo",
+      "lat": 31.2342,
+      "lng": 121.4079,
+      "maps_query": "上海环球港 上海市普陀区中山北路3300号",
+      "highlights": "",
+      "negotiation_tip": ""
     }
   ],
   "cards": [
