@@ -1090,7 +1090,6 @@
         <button type="button" class="btn btn-blue" id="modal-open-check-btn">Tester dans Check</button>
       </div>
 
-      ${IS_PRO_MODE ? `
       <!-- Liens externes de vérification -->
       <div class="ext-links-row">
         <a class="ext-link-btn" href="${escapeHtml(card.links.ebay)}" target="_blank" rel="noopener noreferrer">eBay Sold ↗</a>
@@ -1098,7 +1097,6 @@
         <a class="ext-link-btn" href="${escapeHtml(card.links.pricecharting)}" target="_blank" rel="noopener noreferrer">PriceCharting ↗</a>
         <a class="ext-link-btn" href="${escapeHtml(pokecardexUrl)}" target="_blank" rel="noopener noreferrer">Pokécardex ↗</a>
       </div>
-      ` : ''}
     `;
 
     bindImageFallbacks(bodyEl);
@@ -1190,7 +1188,7 @@
       out.innerHTML = `
         <div class="verdict-card verdict-${isOk ? 'buy' : 'pass'}" style="padding: 12px;">
           <div class="verdict-banner" style="margin-bottom: 8px;">
-            <span class="verdict-label" style="font-size: 15px;">${isOk ? 'OK — BON PRIX' : 'TROP CHER — NÉGOCIER OU PASSER'}</span>
+            <span class="verdict-label" style="font-size: 15px;">${isOk ? 'OK — BON PRIX' : 'ALBATAR IL A FUMÉ'}</span>
           </div>
           <div class="verdict-grid" style="margin-bottom: 0;">
             <div class="metric-box" style="padding: 8px;">
@@ -1439,7 +1437,7 @@
       verdictEl.className = `verdict-card verdict-${isOk ? 'buy' : 'pass'}`;
       verdictEl.innerHTML = `
         <div class="verdict-banner">
-          <span class="verdict-label">${isOk ? 'OK — BON PRIX' : 'TROP CHER — NÉGOCIER OU PASSER'}</span>
+          <span class="verdict-label">${isOk ? 'OK — BON PRIX' : 'ALBATAR IL A FUMÉ'}</span>
         </div>
 
         <div class="verdict-grid">
@@ -1776,9 +1774,10 @@
       const appleMapsUrl = `https://maps.apple.com/?${appleParams.toString()}`;
       const googleQuery = spot.maps_query || addr || label;
       const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(googleQuery)}`;
+      const isGym = /gym/i.test(spot.type || '') || /gym/i.test(spot.name || '');
 
       return `
-        <article class="spot-card">
+        <article class="spot-card${isGym ? ' spot-card-gym' : ''}">
           <div class="spot-header">
             <div>
               <div class="spot-name">${escapeHtml(spot.name)}</div>
@@ -1786,6 +1785,8 @@
             </div>
             ${metroText ? `<span class="spot-metro">${escapeHtml(metroText)}</span>` : ''}
           </div>
+
+          ${isGym ? '<div class="spot-gym-warn">Attention : probablement pas de cartes à l’unité (Gym officiel).</div>' : ''}
 
           ${spot.address_en ? `<div class="spot-addr-en">${escapeHtml(spot.address_en)}</div>` : ''}
 
@@ -2222,7 +2223,10 @@
       const t = document.getElementById('check-section-title');
       const s = document.getElementById('check-section-subtitle');
       if (t) t.textContent = 'Deal Checker Boutique';
-      if (s) s.textContent = 'Verdict instantané avec frais revente -12 % inclus';
+      if (s) {
+        s.textContent = 'Verdict instantané avec frais revente -12 % inclus';
+        s.classList.remove('hidden');
+      }
       document.title = 'PKM SH — Arbitrage (Pro)';
     } else {
       const filterStrip = document.getElementById('filter-strip');

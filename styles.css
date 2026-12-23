@@ -1355,6 +1355,21 @@ img {
   gap: 10px;
 }
 
+.spot-card-gym {
+  border-color: var(--red-border);
+  background: rgba(200, 94, 94, 0.08);
+}
+
+.spot-gym-warn {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--red);
+  background: var(--red-bg);
+  border: 1px solid var(--red-border);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+}
+
 .spot-header {
   display: flex;
   flex-direction: column;
