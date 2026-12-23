@@ -773,6 +773,10 @@
   function matchesFilter(card, filterKey) {
     const catNorm = normalizeText(`${card.category} ${card.set_name} ${card.set_code} ${card.tags.join(' ')}`);
     switch (filterKey) {
+      case 'priority':
+        return card.tags.some((t) => normalizeText(t) === 'prioritaire');
+      case 'promo':
+        return card.category === 'Promo' || card.set_code.toUpperCase() === 'SV-P';
       case 'budget':
         return card.max_buy_cny > 0 && card.max_buy_cny < 500;
       case 'gempack':
@@ -861,8 +865,8 @@
               <div class="card-name-fr">${escapeHtml(card.name_fr)}</div>
               <div class="card-pricing-box">
                 <div class="card-prices-col">
-                  <span class="card-resale-eur">${IS_PRO_MODE ? 'Revente' : 'Cote'} ~${escapeHtml(fmtEur(card.raw_eur))}</span>
-                  <span class="card-max-buy-label">${IS_PRO_MODE ? 'Max achat (-30%)' : 'Bon prix ≤'}</span>
+                  ${IS_PRO_MODE ? `<span class="card-resale-eur">Revente ~${escapeHtml(fmtEur(card.raw_eur))}</span>` : ''}
+                  <span class="card-max-buy-label">${IS_PRO_MODE ? 'Max achat (-30%)' : 'Budget max'}</span>
                   <span class="card-max-buy-cny">${escapeHtml(fmtCny(card.max_buy_cny))}</span>
                 </div>
               </div>
@@ -949,7 +953,7 @@
 
     const pokecardexUrl = getPokecardexUrl(card);
     const profitClass = card.psa10_profit_eur > 0 ? 'pos' : 'neg';
-    const maxBuyLbl = IS_PRO_MODE ? 'Max achat (-30%)' : 'Prix conseillé ≤';
+    const maxBuyLbl = IS_PRO_MODE ? 'Max achat (-30%)' : 'Budget max';
 
     bodyEl.innerHTML = `
       <div class="detail-hero">
@@ -970,37 +974,51 @@
           <span class="detail-ref-badge">${escapeHtml(card.reference)}</span>
           <div class="detail-badges-row">
             ${card.rarity ? `<span class="chip chip-rarity">${escapeHtml(card.rarity)}</span>` : ''}
-            <span class="chip ${getLiquidityBadgeClass(card.liquidity)}">Liquidité : ${escapeHtml(card.liquidity)}</span>
-            ${card.psa10_profitable ? `<span class="chip chip-psa">${IS_PRO_MODE ? 'PSA 10 rentable' : 'PSA 10+'}</span>` : ''}
-            ${card.is_undervalued ? '<span class="chip chip-undervalued">Sous-cotée</span>' : ''}
+            ${IS_PRO_MODE ? `
+              <span class="chip ${getLiquidityBadgeClass(card.liquidity)}">Liquidité : ${escapeHtml(card.liquidity)}</span>
+              ${card.psa10_profitable ? '<span class="chip chip-psa">PSA 10 rentable</span>' : ''}
+              ${card.is_undervalued ? '<span class="chip chip-undervalued">Sous-cotée</span>' : ''}
+            ` : ''}
           </div>
         </div>
       </div>
 
-      <!-- Cotes Raw & PSA 10 côte à côte -->
+      <!-- Cotes / Budgets Raw & PSA 10 côte à côte -->
       <div class="price-compare-grid">
         <div class="price-card">
           <div class="price-card-head">Raw (Loose)</div>
-          <div class="price-main-eur">${escapeHtml(fmtEur(card.raw_eur))}</div>
-          <div class="price-sub-cny">≈ ${escapeHtml(fmtCny(card.raw_cny))}</div>
-          <div class="price-max-box">
+          ${IS_PRO_MODE ? `
+            <div class="price-main-eur">${escapeHtml(fmtEur(card.raw_eur))}</div>
+            <div class="price-sub-cny">≈ ${escapeHtml(fmtCny(card.raw_cny))}</div>
+            <div class="price-max-box">
+              <div class="price-max-lbl">${maxBuyLbl}</div>
+              <div class="price-max-val">${escapeHtml(fmtCny(card.max_buy_cny))}</div>
+            </div>
+          ` : `
             <div class="price-max-lbl">${maxBuyLbl}</div>
-            <div class="price-max-val">${escapeHtml(fmtCny(card.max_buy_cny))}</div>
-          </div>
+            <div class="price-max-val" style="font-size: 22px; margin-top: 2px;">${escapeHtml(fmtCny(card.max_buy_cny))}</div>
+            <div class="price-sub-cny" style="margin-bottom: 0;">≈ ${escapeHtml(fmtEur(card.max_buy_eur))}</div>
+          `}
         </div>
 
         <div class="price-card psa-card">
           <div class="price-card-head">PSA 10</div>
-          <div class="price-main-eur">${escapeHtml(fmtEur(card.psa10_eur))}</div>
-          <div class="price-sub-cny">≈ ${escapeHtml(fmtCny(card.psa10_cny))}</div>
-          <div class="price-max-box">
+          ${IS_PRO_MODE ? `
+            <div class="price-main-eur">${escapeHtml(fmtEur(card.psa10_eur))}</div>
+            <div class="price-sub-cny">≈ ${escapeHtml(fmtCny(card.psa10_cny))}</div>
+            <div class="price-max-box">
+              <div class="price-max-lbl">${maxBuyLbl}</div>
+              <div class="price-max-val">${escapeHtml(fmtCny(card.psa10_max_buy_cny))}</div>
+            </div>
+          ` : `
             <div class="price-max-lbl">${maxBuyLbl}</div>
-            <div class="price-max-val">${escapeHtml(fmtCny(card.psa10_max_buy_cny))}</div>
-          </div>
+            <div class="price-max-val" style="font-size: 22px; margin-top: 2px;">${escapeHtml(fmtCny(card.psa10_max_buy_cny))}</div>
+            <div class="price-sub-cny" style="margin-bottom: 0;">≈ ${escapeHtml(fmtEur(card.psa10_max_buy_eur))}</div>
+          `}
         </div>
       </div>
 
-      ${card.undervalued_note ? `
+      ${IS_PRO_MODE && card.undervalued_note ? `
         <div class="undervalued-banner">
           <strong>Note Sous-cotée :</strong> ${escapeHtml(card.undervalued_note)}
         </div>
@@ -1048,11 +1066,12 @@
         </div>
         <div class="mini-verdict-out" id="mini-verdict-out">
           <div class="verdict-placeholder" style="padding: 6px 0; font-size: 12px;">
-            ${IS_PRO_MODE ? 'Tapez le prix vendeur en ¥ pour voir la marge nette (-12 % frais).' : 'Tapez le prix affiché en ¥ pour le comparer à la cote €.'}
+            ${IS_PRO_MODE ? 'Tapez le prix vendeur en ¥ pour voir la marge nette (-12 % frais).' : 'Tapez le prix affiché en ¥ pour vérifier s’il rentre dans le budget.'}
           </div>
         </div>
       </div>
 
+      ${IS_PRO_MODE ? `
       <!-- Détail des sources de marché -->
       <div class="sources-panel">
         <h3 class="sub-block-title">Sources &amp; Fraîcheur</h3>
@@ -1063,6 +1082,7 @@
           </div>
         `).join('')}
       </div>
+      ` : ''}
 
       <!-- Boutons d'action -->
       <div class="modal-actions-grid">
@@ -1070,6 +1090,7 @@
         <button type="button" class="btn btn-blue" id="modal-open-check-btn">Tester dans Check</button>
       </div>
 
+      ${IS_PRO_MODE ? `
       <!-- Liens externes de vérification -->
       <div class="ext-links-row">
         <a class="ext-link-btn" href="${escapeHtml(card.links.ebay)}" target="_blank" rel="noopener noreferrer">eBay Sold ↗</a>
@@ -1077,6 +1098,7 @@
         <a class="ext-link-btn" href="${escapeHtml(card.links.pricecharting)}" target="_blank" rel="noopener noreferrer">PriceCharting ↗</a>
         <a class="ext-link-btn" href="${escapeHtml(pokecardexUrl)}" target="_blank" rel="noopener noreferrer">Pokécardex ↗</a>
       </div>
+      ` : ''}
     `;
 
     bindImageFallbacks(bodyEl);
@@ -1154,17 +1176,21 @@
     if (!out) return;
     const ask = parseDecimalInput(state.miniCheckAskCny);
     if (!Number.isFinite(ask) || ask <= 0) {
-      out.innerHTML = `<div class="verdict-placeholder" style="padding: 6px 0; font-size: 12px;">${IS_PRO_MODE ? 'Tapez le prix vendeur en ¥ pour voir la marge nette (-12 % frais).' : 'Tapez le prix affiché en ¥ pour le comparer à la cote €.'}</div>`;
+      out.innerHTML = `<div class="verdict-placeholder" style="padding: 6px 0; font-size: 12px;">${IS_PRO_MODE ? 'Tapez le prix vendeur en ¥ pour voir la marge nette (-12 % frais).' : 'Tapez le prix affiché en ¥ pour vérifier s’il rentre dans le budget.'}</div>`;
       return;
     }
 
     const d = evaluateDeal(card, state.miniCheckMode, ask);
-    const friendLabels = { buy: 'BON PRIX', nego: 'PRIX CORRECT', pass: 'AU-DESSUS DE LA COTE' };
     if (!IS_PRO_MODE) {
+      const activeResale = state.miniCheckMode === 'psa10' ? card.psa10_eur : card.raw_eur;
+      const netProceeds = activeResale * (1 - RESALE_FEE_RATE);
+      const target35Cny = Math.max(0, Math.floor(netProceeds * 0.65 * state.fxRate));
+      const target30Cny = Math.max(0, Math.floor(netProceeds * 0.70 * state.fxRate));
+      const isOk = ask <= target30Cny;
       out.innerHTML = `
-        <div class="verdict-card verdict-${d.verdictCode}" style="padding: 12px;">
+        <div class="verdict-card verdict-${isOk ? 'buy' : 'pass'}" style="padding: 12px;">
           <div class="verdict-banner" style="margin-bottom: 8px;">
-            <span class="verdict-label" style="font-size: 15px;">${friendLabels[d.verdictCode]}</span>
+            <span class="verdict-label" style="font-size: 15px;">${isOk ? 'OK — BON PRIX' : 'TROP CHER — NÉGOCIER OU PASSER'}</span>
           </div>
           <div class="verdict-grid" style="margin-bottom: 0;">
             <div class="metric-box" style="padding: 8px;">
@@ -1172,10 +1198,11 @@
               <div class="metric-value" style="font-size: 15px;">${escapeHtml(fmtEur(d.buyEur, 2))}</div>
             </div>
             <div class="metric-box" style="padding: 8px;">
-              <div class="metric-label">Prix conseillé</div>
-              <div class="metric-value pos" style="font-size: 15px;">≤ ${escapeHtml(fmtCny(d.targetCny30))}</div>
+              <div class="metric-label">${isOk ? 'Budget max' : 'Proposer (-35/-30 %)'}</div>
+              <div class="metric-value pos" style="font-size: 14px;">${isOk ? `≤ ${escapeHtml(fmtCny(target30Cny))}` : `${escapeHtml(fmtCny(target35Cny))} – ${escapeHtml(fmtCny(target30Cny))}`}</div>
             </div>
           </div>
+          ${!isOk ? `<div style="font-size: 12px; color: var(--text-secondary); margin-top: 8px;">Sinon passer.</div>` : ''}
         </div>
       `;
       return;
@@ -1367,7 +1394,9 @@
           <div class="check-preview-name">${escapeHtml(card.name_fr)}</div>
           <div class="check-preview-meta">
             <span class="card-ref">${escapeHtml(card.reference)}</span>
-            <span>${IS_PRO_MODE ? 'Revente' : 'Cote'} ${state.checkMode === 'psa10' ? 'PSA 10' : 'Raw'} : <strong>${escapeHtml(fmtEur(activeResale))}</strong></span>
+            <span>${IS_PRO_MODE
+              ? `Revente ${state.checkMode === 'psa10' ? 'PSA 10' : 'Raw'} : <strong>${escapeHtml(fmtEur(activeResale))}</strong>`
+              : `Budget max ${state.checkMode === 'psa10' ? 'PSA 10' : 'Raw'} : <strong>${escapeHtml(fmtCny(target30Cny))}</strong>`}</span>
           </div>
         </div>
       `;
@@ -1382,10 +1411,8 @@
           <button type="button" class="quick-chip" data-step-pct="0.90">-10 % sur saisie</button>
         `;
       } else {
-        const refCny = Math.round(activeResale * state.fxRate);
         chipsEl.innerHTML = `
-          <button type="button" class="quick-chip" data-set-cny="${target30Cny}">Prix conseillé (${escapeHtml(fmtCny(target30Cny))})</button>
-          <button type="button" class="quick-chip" data-set-cny="${refCny}">Cote € (${escapeHtml(fmtCny(refCny))})</button>
+          <button type="button" class="quick-chip" data-set-cny="${target30Cny}">Budget max (${escapeHtml(fmtCny(target30Cny))})</button>
         `;
       }
     }
@@ -1398,20 +1425,21 @@
       verdictEl.innerHTML = `
         <div class="verdict-placeholder">
           Saisissez le prix demandé en <strong>¥</strong>.<br>
-          <span style="font-size: 12px; color: var(--text-muted);">${IS_PRO_MODE ? 'Cible 30 % nette' : 'Prix conseillé'} pour cette carte : <strong style="color: var(--emerald);">${escapeHtml(fmtCny(target30Cny))}</strong></span>
+          <span style="font-size: 12px; color: var(--text-muted);">${IS_PRO_MODE ? 'Cible 30 % nette' : 'Budget max'} pour cette carte : <strong style="color: var(--emerald);">${escapeHtml(fmtCny(target30Cny))}</strong></span>
         </div>
       `;
       return;
     }
 
     const d = evaluateDeal(card, state.checkMode, ask);
-    const friendLabels = { buy: 'BON PRIX', nego: 'PRIX CORRECT', pass: 'AU-DESSUS DE LA COTE' };
 
     if (!IS_PRO_MODE) {
-      verdictEl.className = `verdict-card verdict-${d.verdictCode}`;
+      const target35Cny = Math.max(0, Math.floor(netProceeds * 0.65 * state.fxRate));
+      const isOk = ask <= target30Cny;
+      verdictEl.className = `verdict-card verdict-${isOk ? 'buy' : 'pass'}`;
       verdictEl.innerHTML = `
         <div class="verdict-banner">
-          <span class="verdict-label">${friendLabels[d.verdictCode]}</span>
+          <span class="verdict-label">${isOk ? 'OK — BON PRIX' : 'TROP CHER — NÉGOCIER OU PASSER'}</span>
         </div>
 
         <div class="verdict-grid">
@@ -1420,18 +1448,28 @@
             <div class="metric-value">${escapeHtml(fmtEur(d.buyEur, 2))}</div>
           </div>
           <div class="metric-box">
-            <div class="metric-label">Cote estimée (€)</div>
-            <div class="metric-value">${escapeHtml(fmtEur(activeResale, 2))}</div>
+            <div class="metric-label">Budget max</div>
+            <div class="metric-value pos">≤ ${escapeHtml(fmtCny(target30Cny))}</div>
           </div>
         </div>
 
-        <div class="target-box">
-          <div class="target-box-left">
-            <strong>Prix conseillé en boutique</strong>
-            <span>Repère pour acheter sans surpayer</span>
+        ${isOk ? `
+          <div class="target-box">
+            <div class="target-box-left">
+              <strong>Dans le budget</strong>
+              <span>Tu peux prendre à ce prix</span>
+            </div>
+            <div class="target-price-cny">${escapeHtml(fmtCny(ask))}</div>
           </div>
-          <div class="target-price-cny">≤ ${escapeHtml(fmtCny(d.targetCny30))}</div>
-        </div>
+        ` : `
+          <div class="target-box">
+            <div class="target-box-left">
+              <strong>Proposer entre ${escapeHtml(fmtCny(target35Cny))} et ${escapeHtml(fmtCny(target30Cny))}</strong>
+              <span>Sinon passer.</span>
+            </div>
+            <div class="target-price-cny">${escapeHtml(fmtCny(target35Cny))}–${escapeHtml(fmtCny(target30Cny))}</div>
+          </div>
+        `}
       `;
       return;
     }
@@ -2186,6 +2224,22 @@
       if (t) t.textContent = 'Deal Checker Boutique';
       if (s) s.textContent = 'Verdict instantané avec frais revente -12 % inclus';
       document.title = 'PKM SH — Arbitrage (Pro)';
+    } else {
+      const filterStrip = document.getElementById('filter-strip');
+      if (filterStrip) {
+        filterStrip.innerHTML = `
+          <button type="button" class="filter-pill active" data-filter="all">Toutes</button>
+          <button type="button" class="filter-pill" data-filter="priority">Prioritaires</button>
+          <button type="button" class="filter-pill" data-filter="gempack">Gem Pack</button>
+          <button type="button" class="filter-pill" data-filter="151">151 Collect</button>
+          <button type="button" class="filter-pill" data-filter="30th">30th</button>
+          <button type="button" class="filter-pill" data-filter="promo">Promos</button>
+        `;
+      }
+      const sortSel = document.getElementById('catalogue-sort');
+      if (sortSel) {
+        sortSel.querySelectorAll('option[value="psa_mult_desc"], option[value="raw_eur_desc"]').forEach((opt) => opt.remove());
+      }
     }
     state.purchases = loadPurchases();
     bindEvents();

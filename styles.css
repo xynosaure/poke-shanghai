@@ -1357,9 +1357,9 @@ img {
 
 .spot-header {
   display: flex;
+  flex-direction: column;
   align-items: flex-start;
-  justify-content: space-between;
-  gap: 8px;
+  gap: 6px;
 }
 
 .spot-name {
@@ -1383,8 +1383,10 @@ img {
   background: var(--psa-blue-bg);
   border: 1px solid var(--psa-blue-border);
   color: var(--psa-blue);
-  flex-shrink: 0;
-  text-align: right;
+  text-align: left;
+  white-space: normal;
+  max-width: 100%;
+  align-self: flex-start;
 }
 
 .spot-addr-en {
