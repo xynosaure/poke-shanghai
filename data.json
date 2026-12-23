@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-23T14:29:56Z",
-  "updated_at_shanghai": "2026-12-23 22:29 CST",
+  "updated_at": "2026-12-23T14:44:38Z",
+  "updated_at_shanghai": "2026-12-23 22:44 CST",
   "fx": {
     "EUR_CNY": 7.1692,
     "USD_CNY": 6.706455,
     "USD_EUR": 0.935454,
     "source": "frankfurter",
-    "updated_at": "2026-12-23T14:29:56.630479Z"
+    "updated_at": "2026-12-23T14:44:38.719753Z"
   },
   "params": {
     "resale_fee_rate": 0.12,
@@ -192,7 +192,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cs6ac-raikou-v",
@@ -277,7 +277,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cs6ac-entei-v",
@@ -362,7 +362,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cs5bc-lucario-vstar",
@@ -447,7 +447,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cs6ac-zamazenta-v",
@@ -532,7 +532,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "151c-172-pikachu-gengar",
@@ -617,7 +617,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "151c-171-pikachu-hope",
@@ -702,7 +702,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "151c-170-pikachu-journey",
@@ -787,7 +787,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "151c-173-pikachu-gather",
@@ -872,7 +872,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cs4ac-173-umbreon-vmax",
@@ -957,7 +957,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cs4bc-165-rayquaza-vmax",
@@ -1042,7 +1042,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cs6bc-150-giratina-v",
@@ -1127,7 +1127,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "csv95c-234-sylveon-ex",
@@ -1212,7 +1212,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "svp-024-magikarp",
@@ -1297,7 +1297,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "svp-098-charmander",
@@ -1382,7 +1382,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cbb7c-307-mistys-psyduck",
@@ -1467,7 +1467,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cbb3c-02-meowth",
@@ -1552,7 +1552,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "30thp-001-bulbasaur",
@@ -1637,7 +1637,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "30thp-002-charmander",
@@ -1722,7 +1722,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "30thp-003-squirtle",
@@ -1807,7 +1807,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cbb2c-01-eevee",
@@ -1892,7 +1892,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Illustration exclusive S-Chinese Gem Pack Vol.2 introuvable en japonais ou anglais ; abondante dans les classeurs à Shanghai autour de 100-130 ¥ mais recherchée à 28 €+ en Europe.",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cbb2c-07-leafeon",
@@ -1977,7 +1977,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Évolition AR 100% exclusive Chine continentale (CBB2C). Décote locale importante face à Nymphali/Noctali alors que les collectionneurs EU complètent le set d'Évolitions Gem Pack.",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cbb2c-09-sylveon",
@@ -2062,7 +2062,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Hit majeur de Gem Pack Vol.2 exclusif S-Chinese : prime d'exportation très forte en France/EU et multiplicateur PSA 10 supérieur à x2.1 grâce à la qualité d'impression japonaise des cartes S-CN.",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cbb3c-03-gengar",
@@ -2147,7 +2147,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Artwork Ectoplasma exclusif Gem Pack Vol.3 : demande occidentale explosive sur les cartes Gengar exclusives S-CN, rotation rapide sur eBay EU et excellent candidat au grading PSA 10.",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "cbb3c-15-ceruledge",
@@ -2232,7 +2232,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Ticket d'entrée bas (< 110 ¥ en boutique à Shanghai) pour une AR exclusive très esthétique dont le ratio PSA 10 / Raw dépasse x3.0 en Europe.",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     },
     {
       "id": "svp-001-pikachu-gym",
@@ -2317,7 +2317,7 @@
         "outliers_removed": 0
       },
       "undervalued_note": "Première promo numérotée du bloc SV-P distribuée uniquement dans les Pokémon Card Gyms chinois (Cloud Nine / Wujiaochang). Offre quasi nulle en Europe hors import direct.",
-      "updated_at": "2026-12-23T14:29:56Z"
+      "updated_at": "2026-12-23T14:44:38Z"
     }
   ]
 }
