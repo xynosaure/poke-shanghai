@@ -25,6 +25,9 @@
       type: 'Hobby Mall & Singles Hub',
       address_cn: '上海市黄浦区广西北路248号 百米香榭商业街',
       address_en: '248 Guangxi North Road, Huangpu (incl. JE Pokemon Cards 208/212)',
+      lat: 31.2392,
+      lng: 121.4744,
+      maps_query: '百米香榭商业街 上海市黄浦区广西北路248号',
       highlights: 'Épicentre TCG de Shanghai : concentration de boutiques spécialisées singles S-Chinese (notamment JE Pokemon Cards 208/212), slabs PSA/CCIC et vitrines de dépôt-vente.',
       negotiation_tip: 'Négociation directe possible (-5% à -12% via Alipay/WeChat Pay sur achats groupés de singles raw).'
     },
@@ -37,6 +40,9 @@
       type: 'Official Pokémon Card Gym',
       address_cn: '上海市长宁区长宁路1018号 龙之梦城市生活中心3楼红中庭 宝可梦卡牌道馆',
       address_en: '3F Red Atrium, 1018 Changning Road',
+      lat: 31.2218,
+      lng: 121.4172,
+      maps_query: '龙之梦城市生活中心 上海市长宁区长宁路1018号',
       highlights: 'Gym officiel Pokémon Shanghai (3F Red Atrium) : événements officiels, promos Gym SV-P, produits scellés au MSRP et communauté locale active pour échanges/achats.',
       negotiation_tip: "Prix fixes en caisse officielle ; excellentes opportunités d'échanges/achats avec les joueurs autour des tables."
     },
@@ -49,6 +55,9 @@
       type: 'ACG Flagship Mall',
       address_cn: '上海市黄浦区南京东路340-372号 百联ZX创趣场',
       address_en: '340-372 Nanjing Road East, Huangpu',
+      lat: 31.2389,
+      lng: 121.4831,
+      maps_query: '百联ZX创趣场 上海市黄浦区南京东路340号',
       highlights: 'Centre commercial 100% ACG sur Nanjing Road East (à 10 min à pied de Baimixiangxie). Plusieurs étages avec corners TCG, vitrines singles premium et mystery packs.',
       negotiation_tip: "Loyers élevés = prix affichés souvent +10-15% au-dessus de Baimixiangxie ; toujours vérifier le plafond d'achat ¥ avant de payer."
     },
@@ -61,6 +70,9 @@
       type: 'Official Pokémon Card Gym',
       address_cn: '上海市杨浦区淞沪路77号 五角场万达广场B1层 宝可梦卡牌道馆',
       address_en: 'B1, 77 Songhu Road, Yangpu',
+      lat: 31.3036,
+      lng: 121.5144,
+      maps_query: '五角场万达广场 上海市杨浦区淞沪路77号',
       highlights: 'Second grand Gym officiel de Shanghai (niveau B1), quartier universitaire Fudan/Tongji : forte rotation de promos Gym Battle et tournois quotidiens.',
       negotiation_tip: 'Idéal pour sourcer des promos Gym SV-P fraîches et des cartes Gem Pack auprès des joueurs locaux.'
     },
@@ -73,6 +85,9 @@
       type: 'Card Club & High-End Singles',
       address_cn: '上海市静安区宝昌路825-1号 M3 Card Club',
       address_en: "825-1 Baochang Road, Jing'an",
+      lat: 31.2528,
+      lng: 121.4651,
+      maps_query: '上海市静安区宝昌路825-1号 M3 Card Club',
       highlights: 'Club spécialisé fréquenté par les collectionneurs et graders shanghaïens : belles vitrines Alt Art, 151 Collect exclusives et cartes raw triées.',
       negotiation_tip: 'Inspecter le centrage et le whitening sous lampe avant achat pour maximiser le hit rate PSA 10.'
     }
@@ -1648,6 +1663,16 @@
       const tip = spot.negotiation_tip || spot.tip || '';
       const highlights = spot.highlights || spot.description || '';
       const metroText = [spot.district, spot.metro].filter(Boolean).join(' · ');
+      const label = spot.name_cn || spot.name || '';
+      const addr = spot.address_cn || spot.address_en || '';
+      const hasCoords = Number.isFinite(Number(spot.lat)) && Number.isFinite(Number(spot.lng));
+      const appleParams = new URLSearchParams({ q: label, address: addr });
+      if (hasCoords) {
+        appleParams.set('ll', `${spot.lat},${spot.lng}`);
+      }
+      const appleMapsUrl = `https://maps.apple.com/?${appleParams.toString()}`;
+      const googleQuery = spot.maps_query || addr || label;
+      const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(googleQuery)}`;
 
       return `
         <article class="spot-card">
@@ -1666,9 +1691,26 @@
           ${highlights ? `<div class="spot-addr-en">${escapeHtml(highlights)}</div>` : ''}
           ${tip ? `<div class="spot-tip"><strong>Astuce terrain :</strong> ${escapeHtml(tip)}</div>` : ''}
 
-          <button type="button" class="btn btn-primary btn-full" data-copy-spot="${idx}">
-            Copier pour Didi / Amap
-          </button>
+          <div class="spot-actions">
+            <div class="spot-maps-row">
+              <a class="btn btn-secondary spot-map-btn" href="${escapeHtml(appleMapsUrl)}" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Apple Plans
+              </a>
+              <a class="btn btn-secondary spot-map-btn" href="${escapeHtml(googleMapsUrl)}" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+                Google Maps
+              </a>
+            </div>
+            <button type="button" class="btn btn-primary btn-full" data-copy-spot="${idx}">
+              Copier pour Didi / Amap
+            </button>
+          </div>
         </article>
       `;
     }).join('');

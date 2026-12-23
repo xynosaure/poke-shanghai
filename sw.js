@@ -1,5 +1,5 @@
 /* Service Worker — Pokémon SH Arbitrage (Zero CDN / Offline-First Shanghai PWA) */
-const CACHE_NAME = 'pkm-sh-v1';
+const CACHE_NAME = 'pkm-sh-v2';
 const DATA_TIMEOUT_MS = 3000;
 
 const CARD_IDS = [
@@ -37,7 +37,29 @@ const CORE_ASSETS = [
   './assets/icons/icon-512.svg'
 ];
 
-const CARD_ASSETS = CARD_IDS.map((id) => `./assets/cards/${id}.svg`);
+const CARD_ASSETS = [
+  './assets/cards/151c-172-pikachu-gengar.svg',
+  './assets/cards/151c-171-pikachu-hope.svg',
+  './assets/cards/151c-170-pikachu-journey.svg',
+  './assets/cards/151c-173-pikachu-gather.svg',
+  './assets/cards/cs4ac-173-umbreon-vmax.svg',
+  './assets/cards/cs4bc-165-rayquaza-vmax.svg',
+  './assets/cards/cs6bc-150-giratina-v.svg',
+  './assets/cards/csv95c-234-sylveon-ex.svg',
+  './assets/cards/svp-024-magikarp.svg',
+  './assets/cards/cbb7c-307-mistys-psyduck.svg',
+  './assets/cards/cbb3c-02-meowth.svg',
+  './assets/cards/30thp-001-bulbasaur.svg',
+  './assets/cards/30thp-002-charmander.svg',
+  './assets/cards/30thp-003-squirtle.svg',
+  './assets/cards/cbb2c-01-eevee.svg',
+  './assets/cards/cbb2c-07-leafeon.svg',
+  './assets/cards/cbb2c-09-sylveon.svg',
+  './assets/cards/cbb3c-03-gengar.svg',
+  './assets/cards/cbb3c-15-ceruledge.svg',
+  './assets/cards/svp-001-pikachu-gym.svg',
+  './assets/cards/svp-003-mew-ex-mission.svg'
+];
 const PRECACHE_URLS = [...CORE_ASSETS, ...CARD_ASSETS];
 
 self.addEventListener('install', (event) => {

@@ -320,5 +320,36 @@ class TestPriceCardAndWatchlistContract(unittest.TestCase):
         self.assertEqual(live_obj["sources"]["outliers_removed"], 1)
 
 
+class TestCustomImageImport(unittest.TestCase):
+    def test_custom_import_takes_priority_and_compresses_to_webp(self) -> None:
+        import tempfile
+        from PIL import Image
+        from scripts.fetch_images import ensure_card_image
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            custom_dir = tmp_path / "cards_import"
+            out_dir = tmp_path / "assets"
+            custom_dir.mkdir()
+            out_dir.mkdir()
+
+            card_id = "cbb3c-02-meowth"
+            src_png = custom_dir / f"{card_id}.png"
+            img = Image.new("RGB", (600, 840), (36, 39, 46))
+            img.save(src_png, format="PNG")
+
+            result = ensure_card_image(
+                {"id": card_id, "image_urls": []},
+                output_dir=str(out_dir),
+                custom_dir=str(custom_dir),
+                max_bytes=80_000,
+            )
+
+            self.assertEqual(result["status"], "webp_custom")
+            self.assertTrue(result["image"].endswith(f"{card_id}.webp"))
+            self.assertLessEqual(result["bytes"], 80_000)
+            self.assertTrue((out_dir / f"{card_id}.webp").is_file())
+
+
 if __name__ == "__main__":
     unittest.main()

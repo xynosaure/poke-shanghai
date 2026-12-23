@@ -7,7 +7,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="PKM SH">
-  <meta name="theme-color" content="#0b0f17">
+  <meta name="theme-color" content="#121316">
   <meta name="format-detection" content="telephone=no">
   <meta name="description" content="Arbitrage Pokémon S-Chinese Shanghai : cotes Raw/PSA 10, Deal Checker boutique et franchise douanière 430 €.">
   <title>PKM SH — Arbitrage Pokémon S-Chinese</title>
@@ -19,39 +19,41 @@
 <body>
   <!-- HEADER PERSISTANT + FRANCHISE DOUANIÈRE 430 € -->
   <header class="app-header" id="app-header">
-    <div class="header-top">
-      <div class="brand-group">
-        <span class="brand-title">PKM SH</span>
-        <span class="badge-cn" aria-label="Simplified Chinese">CN</span>
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="brand-group">
+          <span class="brand-title">PKM SH</span>
+          <span class="badge-cn" aria-label="Simplified Chinese">CN</span>
+        </div>
+        <div class="header-meta">
+          <span class="meta-pill meta-rate" id="header-fx-rate">1 € = 7.17 ¥</span>
+          <span class="meta-pill meta-date" id="header-updated-at">MAJ --</span>
+          <span class="net-pill" id="net-status" role="status" aria-live="polite">
+            <span class="net-dot" aria-hidden="true"></span>
+            <span class="net-label" id="net-label">En ligne</span>
+          </span>
+        </div>
       </div>
-      <div class="header-meta">
-        <span class="meta-pill meta-rate" id="header-fx-rate">1 € = 7.17 ¥</span>
-        <span class="meta-pill meta-date" id="header-updated-at">MAJ --</span>
-        <span class="net-pill" id="net-status" role="status" aria-live="polite">
-          <span class="net-dot" aria-hidden="true"></span>
-          <span class="net-label" id="net-label">En ligne</span>
-        </span>
-      </div>
-    </div>
 
-    <!-- Barre Franchise Douanière 430 € (cliquable -> onglet Douane) -->
-    <button type="button" class="customs-bar-btn" id="header-customs-btn" aria-label="Ouvrir le suivi franchise douanière 430 euros">
-      <div class="customs-bar-row">
-        <div class="customs-bar-title">
-          <span class="customs-icon" aria-hidden="true">✈</span>
-          <span>Franchise 430 €</span>
+      <!-- Barre Franchise Douanière 430 € (cliquable -> onglet Douane) -->
+      <button type="button" class="customs-bar-btn" id="header-customs-btn" aria-label="Ouvrir le suivi franchise douanière 430 euros">
+        <div class="customs-bar-row">
+          <div class="customs-bar-title">
+            <span class="customs-icon" aria-hidden="true">✈</span>
+            <span>Franchise 430 €</span>
+          </div>
+          <div class="customs-bar-values" id="header-customs-values">
+            <span class="cny-val">0 ¥</span>
+            <span class="sep">·</span>
+            <span class="eur-val">0 € / 430 €</span>
+          </div>
         </div>
-        <div class="customs-bar-values" id="header-customs-values">
-          <span class="cny-val">0 ¥</span>
-          <span class="sep">·</span>
-          <span class="eur-val">0 € / 430 €</span>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="header-customs-fill" style="width: 0%;"></div>
         </div>
-      </div>
-      <div class="progress-track" aria-hidden="true">
-        <div class="progress-fill" id="header-customs-fill" style="width: 0%;"></div>
-      </div>
-      <div class="customs-bar-alert hidden" id="header-customs-alert"></div>
-    </button>
+        <div class="customs-bar-alert hidden" id="header-customs-alert"></div>
+      </button>
+    </div>
   </header>
 
   <!-- CONTENU PRINCIPAL (4 VUES) -->

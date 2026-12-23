@@ -23,8 +23,10 @@ _DEFAULT_HEADERS = {
     "Accept": "image/avif,image/webp,image/png,image/jpeg,*/*;q=0.8",
 }
 
-_QUALITY_STEPS = (85, 78, 70, 62, 55, 48)
+_QUALITY_STEPS = (88, 82, 75, 68, 60, 50)
 _WIDTH_STEPS = (480, 360)
+_CUSTOM_EXTENSIONS = (".webp", ".png", ".jpg", ".jpeg")
+_ALPHA_BG_RGB = (22, 24, 29)  # #16181d matching .card-art-wrap
 
 
 def _posix_path(path: Path) -> str:
@@ -54,13 +56,13 @@ def _encode_webp_under_limit(raw_bytes: bytes, max_bytes: int) -> bytes | None:
     try:
         with Image.open(io.BytesIO(raw_bytes)) as src:
             if src.mode in ("RGBA", "LA", "PA"):
-                bg = Image.new("RGB", src.size, (11, 15, 23))
+                bg = Image.new("RGB", src.size, _ALPHA_BG_RGB)
                 alpha = src.convert("RGBA")
                 bg.paste(alpha, mask=alpha.split()[-1])
                 base_img = bg
             elif src.mode == "P":
                 base_img = src.convert("RGBA")
-                bg = Image.new("RGB", base_img.size, (11, 15, 23))
+                bg = Image.new("RGB", base_img.size, _ALPHA_BG_RGB)
                 bg.paste(base_img, mask=base_img.split()[-1])
                 base_img = bg
             else:
@@ -104,12 +106,38 @@ def _atomic_write_bytes(dest: Path, payload: bytes) -> None:
         raise
 
 
+def _find_custom_source(card_id: str, custom_dir: Path) -> Path | None:
+    """Find a user-supplied card scan matching `<card_id>.(webp|png|jpg|jpeg)` (case-insensitive)."""
+    if not custom_dir.is_dir():
+        return None
+    target_stem = card_id.lower()
+    matches: list[Path] = []
+    for entry in custom_dir.iterdir():
+        if not entry.is_file():
+            continue
+        if entry.stem.lower() == target_stem and entry.suffix.lower() in _CUSTOM_EXTENSIONS:
+            matches.append(entry)
+    if not matches:
+        return None
+    # Deterministic priority following _CUSTOM_EXTENSIONS order
+    matches.sort(key=lambda p: _CUSTOM_EXTENSIONS.index(p.suffix.lower()))
+    return matches[0]
+
+
 def ensure_card_image(
     card: dict[str, Any],
     output_dir: str = "assets/cards",
     max_bytes: int = 80_000,
+    custom_dir: str = "cards_import",
 ) -> dict[str, Any]:
-    """Ensure a lightweight local card visual exists, preferring cached/optimized WebP over SVG fallback."""
+    """Ensure a lightweight local card visual exists.
+
+    Priority order:
+      1. User-supplied scan in ``custom_dir/<id>.(webp|png|jpg|jpeg)`` -> optimized WebP <= ``max_bytes``.
+      2. Existing cached ``output_dir/<id>.webp`` within ``max_bytes`` (protects imported Chinese scans).
+      3. Candidate URLs in ``card["image_urls"]`` -> downloaded & compressed WebP.
+      4. Clean minimalist local SVG fallback ``output_dir/<id>.svg``.
+    """
     card_id = str(card.get("id", "")).strip()
     if not card_id:
         raise ValueError("card['id'] is required")
@@ -122,7 +150,24 @@ def ensure_card_image(
     svg_str = _posix_path(svg_path)
     webp_str = _posix_path(webp_path)
 
-    # 1. Reuse cached WebP if valid and within size budget
+    # 1. User-supplied custom image (highest priority — always re-optimizes into WebP)
+    custom_src = _find_custom_source(card_id, Path(custom_dir))
+    if custom_src is not None and Image is not None:
+        try:
+            raw_bytes = custom_src.read_bytes()
+            optimized = _encode_webp_under_limit(raw_bytes, max_bytes=max_bytes)
+            if optimized is not None:
+                _atomic_write_bytes(webp_path, optimized)
+                return {
+                    "image": webp_str,
+                    "fallback_image": svg_str,
+                    "bytes": len(optimized),
+                    "status": "webp_custom",
+                }
+        except OSError:
+            pass
+
+    # 2. Reuse cached WebP if valid and within size budget
     if webp_path.is_file():
         size = webp_path.stat().st_size
         if 0 < size <= max_bytes:
@@ -133,7 +178,7 @@ def ensure_card_image(
                 "status": "webp_cached",
             }
 
-    # 2. Try downloading and compressing candidate image URLs if Pillow is available
+    # 3. Try downloading and compressing candidate image URLs if Pillow is available
     image_urls = card.get("image_urls") or []
     if Image is not None and isinstance(image_urls, (list, tuple)):
         for url in image_urls:
@@ -150,7 +195,7 @@ def ensure_card_image(
                     "status": "webp_downloaded",
                 }
 
-    # 3. Clean fallback to local SVG visual
+    # 4. Clean fallback to local SVG visual
     svg_size = svg_path.stat().st_size if svg_path.is_file() else 0
     return {
         "image": svg_str,

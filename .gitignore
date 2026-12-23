@@ -9,6 +9,10 @@ __pycache__/
 _site/
 *.tmp
 
+# Custom raw card images (only optimized WebP in assets/cards/ are committed)
+cards_import/*
+!cards_import/README.txt
+
 # OS metadata
 .DS_Store
 Thumbs.db

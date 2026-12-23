@@ -16,6 +16,9 @@
       "address_cn": "上海市黄浦区广西北路248号 百米香榭商业街",
       "didi_text": "上海市黄浦区广西北路248号 百米香榭商业街",
       "address_en": "248 Guangxi North Road, Huangpu (incl. JE Pokemon Cards 208/212)",
+      "lat": 31.2392,
+      "lng": 121.4744,
+      "maps_query": "百米香榭商业街 上海市黄浦区广西北路248号",
       "highlights": "Épicentre TCG de Shanghai : concentration de boutiques spécialisées singles S-Chinese (notamment JE Pokemon Cards 208/212), slabs PSA/CCIC et vitrines de dépôt-vente.",
       "negotiation_tip": "Négociation directe possible (-5% à -12% via Alipay/WeChat Pay sur achats groupés de singles raw)."
     },
@@ -29,6 +32,9 @@
       "address_cn": "上海市长宁区长宁路1018号 龙之梦城市生活中心3楼红中庭 宝可梦卡牌道馆",
       "didi_text": "上海市长宁区长宁路1018号 龙之梦城市生活中心3楼红中庭 宝可梦卡牌道馆",
       "address_en": "3F Red Atrium, 1018 Changning Road",
+      "lat": 31.2218,
+      "lng": 121.4172,
+      "maps_query": "龙之梦城市生活中心 上海市长宁区长宁路1018号",
       "highlights": "Gym officiel Pokémon Shanghai (3F Red Atrium) : événements officiels, promos Gym SV-P, produits scellés au MSRP et communauté locale active pour échanges/achats.",
       "negotiation_tip": "Prix fixes en caisse officielle ; excellentes opportunités d'échanges/achats avec les joueurs autour des tables."
     },
@@ -42,6 +48,9 @@
       "address_cn": "上海市黄浦区南京东路340-372号 百联ZX创趣场",
       "didi_text": "上海市黄浦区南京东路340-372号 百联ZX创趣场",
       "address_en": "340-372 Nanjing Road East, Huangpu",
+      "lat": 31.2389,
+      "lng": 121.4831,
+      "maps_query": "百联ZX创趣场 上海市黄浦区南京东路340号",
       "highlights": "Centre commercial 100% ACG sur Nanjing Road East (à 10 min à pied de Baimixiangxie). Plusieurs étages avec corners TCG, vitrines singles premium et mystery packs.",
       "negotiation_tip": "Loyers élevés = prix affichés souvent +10-15% au-dessus de Baimixiangxie ; toujours vérifier le plafond d'achat ¥ avant de payer."
     },
@@ -55,6 +64,9 @@
       "address_cn": "上海市杨浦区淞沪路77号 五角场万达广场B1层 宝可梦卡牌道馆",
       "didi_text": "上海市杨浦区淞沪路77号 五角场万达广场B1层 宝可梦卡牌道馆",
       "address_en": "B1, 77 Songhu Road, Yangpu",
+      "lat": 31.3036,
+      "lng": 121.5144,
+      "maps_query": "五角场万达广场 上海市杨浦区淞沪路77号",
       "highlights": "Second grand Gym officiel de Shanghai (niveau B1), quartier universitaire Fudan/Tongji : forte rotation de promos Gym Battle et tournois quotidiens.",
       "negotiation_tip": "Idéal pour sourcer des promos Gym SV-P fraîches et des cartes Gem Pack auprès des joueurs locaux."
     },
@@ -68,6 +80,9 @@
       "address_cn": "上海市静安区宝昌路825-1号 M3 Card Club",
       "didi_text": "上海市静安区宝昌路825-1号 M3 Card Club",
       "address_en": "825-1 Baochang Road, Jing'an",
+      "lat": 31.2528,
+      "lng": 121.4651,
+      "maps_query": "上海市静安区宝昌路825-1号 M3 Card Club",
       "highlights": "Club spécialisé fréquenté par les collectionneurs et graders shanghaïens : belles vitrines Alt Art, 151 Collect exclusives et cartes raw triées.",
       "negotiation_tip": "Inspecter le centrage et le whitening sous lampe avant achat pour maximiser le hit rate PSA 10."
     }
@@ -191,9 +206,7 @@
       "ebay_query": "Pokemon Chinese Umbreon VMAX 173/132 CS4aC",
       "cardmarket_query": "Umbreon VMAX CS4aC 173",
       "pricecharting_query": "Pokemon Chinese Nine Colors Gathering Umbreon VMAX 173",
-      "image_urls": [
-        "https://images.pokemontcg.io/evs/215_hires.png"
-      ]
+      "image_urls": []
     },
     {
       "id": "cs4bc-165-rayquaza-vmax",
@@ -217,9 +230,7 @@
       "ebay_query": "Pokemon Chinese Rayquaza VMAX 165/132 CS4bC",
       "cardmarket_query": "Rayquaza VMAX CS4bC 165",
       "pricecharting_query": "Pokemon Chinese Nine Colors Gathering Rayquaza VMAX 165",
-      "image_urls": [
-        "https://images.pokemontcg.io/evs/218_hires.png"
-      ]
+      "image_urls": []
     },
     {
       "id": "cs6bc-150-giratina-v",
@@ -243,9 +254,7 @@
       "ebay_query": "Pokemon Chinese Giratina V 150/131 CS6bC",
       "cardmarket_query": "Giratina V CS6bC 150",
       "pricecharting_query": "Pokemon Chinese Giratina V 150 CS6bC",
-      "image_urls": [
-        "https://images.pokemontcg.io/lor/186_hires.png"
-      ]
+      "image_urls": []
     },
     {
       "id": "csv95c-234-sylveon-ex",
@@ -269,9 +278,7 @@
       "ebay_query": "Pokemon Chinese Sylveon ex 234/208 CSV9.5C",
       "cardmarket_query": "Sylveon ex CSV9.5C 234",
       "pricecharting_query": "Pokemon Chinese Sylveon ex 234",
-      "image_urls": [
-        "https://images.pokemontcg.io/sv8pt5/156_hires.png"
-      ]
+      "image_urls": []
     },
     {
       "id": "svp-024-magikarp",
@@ -295,9 +302,7 @@
       "ebay_query": "Pokemon Chinese Magikarp 024/SV-P",
       "cardmarket_query": "Magikarp 024/SV-P",
       "pricecharting_query": "Pokemon Chinese Magikarp 024 SV-P",
-      "image_urls": [
-        "https://images.pokemontcg.io/pal/203_hires.png"
-      ]
+      "image_urls": []
     },
     {
       "id": "cbb7c-307-mistys-psyduck",
