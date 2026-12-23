@@ -12,7 +12,7 @@ et intégrée au cache hors-ligne de la PWA (sw.js) + data.json.
 Note : ce dossier (hors ce README.txt) est ignoré par Git ; seuls les .webp optimisés
 dans assets/cards/ sont envoyés sur GitHub Pages.
 
-=== LISTE DES 27 NOMS DE FICHIERS EXACTS ===
+=== LISTE DES 26 NOMS DE FICHIERS EXACTS ===
 cs5bc-suicune-v             | 水君V CS5bC 156 — CS5bC #156/128
 cs6ac-raikou-v              | 雷公V CS6aC 156 — CS6aC #156/131
 cs6ac-entei-v               | 炎帝V CS6aC 154 — CS6aC #154/131
@@ -39,4 +39,3 @@ cbb2c-09-sylveon            | 仙子伊布 宝石包2 09 15/15 — CBB2C 09 15/1
 cbb3c-03-gengar             | 耿鬼 宝石包3 CBB3C-03 — CBB3C 03 07/07
 cbb3c-15-ceruledge          | 苍炎刃鬼 宝石包3 CBB3C-15 — CBB3C 15 07/07
 svp-001-pikachu-gym         | 皮卡丘 道馆赛 001/SV-P — 001/SV-P
-svp-003-mew-ex-mission      | 梦幻ex 特别任务 003/SV-P — 003/SV-P

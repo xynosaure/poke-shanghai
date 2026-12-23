@@ -1,5 +1,5 @@
 /* Service Worker — Pokémon SH Arbitrage (Zero CDN / Offline-First Shanghai PWA) */
-const CACHE_NAME = 'pkm-sh-v4';
+const CACHE_NAME = 'pkm-sh-v5';
 const DATA_TIMEOUT_MS = 3000;
 
 const CARD_IDS = [
@@ -28,8 +28,7 @@ const CARD_IDS = [
   'cbb2c-09-sylveon',
   'cbb3c-03-gengar',
   'cbb3c-15-ceruledge',
-  'svp-001-pikachu-gym',
-  'svp-003-mew-ex-mission'
+  'svp-001-pikachu-gym'
 ];
 
 const CORE_ASSETS = [
@@ -69,8 +68,7 @@ const CARD_ASSETS = [
   './assets/cards/cbb2c-09-sylveon.webp',
   './assets/cards/cbb3c-03-gengar.webp',
   './assets/cards/cbb3c-15-ceruledge.webp',
-  './assets/cards/svp-001-pikachu-gym.webp',
-  './assets/cards/svp-003-mew-ex-mission.webp'
+  './assets/cards/svp-001-pikachu-gym.webp'
 ];
 const PRECACHE_URLS = [...CORE_ASSETS, ...CARD_ASSETS];
 

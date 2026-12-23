@@ -1,7 +1,7 @@
 {
-  "name": "Pokémon SH Arbitrage",
+  "name": "Pokémon SH Guide",
   "short_name": "PKM SH",
-  "description": "Arbitrage Pokémon S-Chinese terrain Shanghai : cotes Raw/PSA 10, Deal Checker instantané et boutiques Shanghai.",
+  "description": "Guide Pokémon S-Chinese terrain Shanghai : cotes Raw/PSA 10, convertisseur CNY/EUR et boutiques Shanghai.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

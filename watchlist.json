@@ -711,30 +711,6 @@
       "cardmarket_query": "Pikachu 001/SV-P",
       "pricecharting_query": "Pokemon Chinese Pikachu 001 SV-P",
       "image_urls": []
-    },
-    {
-      "id": "svp-003-mew-ex-mission",
-      "name_fr": "Mew ex Mission Spéciale",
-      "name_en": "Mew ex Special Mission",
-      "name_cn": "梦幻ex 特别任务 003/SV-P",
-      "set_name": "SV-P Gym Promo",
-      "set_code": "SV-P",
-      "card_number": "#003/SV-P",
-      "reference": "003/SV-P",
-      "category": "Promo",
-      "rarity": "Gym Promo",
-      "is_discovery": true,
-      "tags": ["Promo", "Sous-cotées"],
-      "fallback_raw_eur": 45.0,
-      "fallback_psa10_eur": 125.0,
-      "liquidity": "Moyenne",
-      "sales_analyzed": 14,
-      "undervalued_note": "Promo d'événement Gym 'Special Mission' à tirage limité en Chine continentale ; décote locale chez les joueurs compétitifs mais forte prime collectionneur Mew en Europe.",
-      "search_query": "Pokemon S-Chinese Mew ex Special Mission 003/SV-P",
-      "ebay_query": "Pokemon Chinese Mew ex 003/SV-P",
-      "cardmarket_query": "Mew ex 003/SV-P",
-      "pricecharting_query": "Pokemon Chinese Mew ex 003 SV-P",
-      "image_urls": []
     }
   ]
 }
