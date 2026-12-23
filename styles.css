@@ -145,7 +145,6 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-bottom: 8px;
 }
 
 .brand-group {
@@ -1451,7 +1450,7 @@ img {
   backdrop-filter: blur(16px);
   border-top: 1px solid var(--border);
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
 }
 

@@ -9,7 +9,7 @@
   <meta name="apple-mobile-web-app-title" content="PKM SH">
   <meta name="theme-color" content="#121316">
   <meta name="format-detection" content="telephone=no">
-  <meta name="description" content="Arbitrage Pokémon S-Chinese Shanghai : cotes Raw/PSA 10, Deal Checker boutique et franchise douanière 430 €.">
+  <meta name="description" content="Arbitrage Pokémon S-Chinese Shanghai : cotes Raw/PSA 10, Deal Checker boutique et adresses locales.">
   <title>PKM SH — Arbitrage Pokémon S-Chinese</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="apple-touch-icon" href="./assets/icons/icon-192.svg">
@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <!-- HEADER PERSISTANT + FRANCHISE DOUANIÈRE 430 € -->
+  <!-- HEADER PERSISTANT -->
   <header class="app-header" id="app-header">
     <div class="header-inner">
       <div class="header-top">
@@ -34,25 +34,6 @@
           </span>
         </div>
       </div>
-
-      <!-- Barre Franchise Douanière 430 € (cliquable -> onglet Douane) -->
-      <button type="button" class="customs-bar-btn" id="header-customs-btn" aria-label="Ouvrir le suivi franchise douanière 430 euros">
-        <div class="customs-bar-row">
-          <div class="customs-bar-title">
-            <span class="customs-icon" aria-hidden="true">✈</span>
-            <span>Franchise 430 €</span>
-          </div>
-          <div class="customs-bar-values" id="header-customs-values">
-            <span class="cny-val">0 ¥</span>
-            <span class="sep">·</span>
-            <span class="eur-val">0 € / 430 €</span>
-          </div>
-        </div>
-        <div class="progress-track" aria-hidden="true">
-          <div class="progress-fill" id="header-customs-fill" style="width: 0%;"></div>
-        </div>
-        <div class="customs-bar-alert hidden" id="header-customs-alert"></div>
-      </button>
     </div>
   </header>
 
@@ -175,63 +156,18 @@
       </div>
     </section>
 
-    <!-- ONGLET 3 : DOUANE (PANIER & FRANCHISE 430 €) -->
-    <section class="view" id="view-douane" aria-label="Panier et Franchise Douanière 430 euros">
-      <div class="section-header">
-        <h1 class="section-title">Panier &amp; Franchise 430 €</h1>
-        <p class="section-subtitle">Suivi temps réel des achats Shanghai &amp; TVA douane FR</p>
-      </div>
-
-      <div class="panel customs-summary-panel" id="douane-summary-panel"></div>
-
-      <div class="receipt-reminder" id="douane-receipt-reminder">
-        <span class="reminder-icon" aria-hidden="true">🧾</span>
-        <div class="reminder-text">
-          <strong>Contrôle Roissy / CDG :</strong> conservez systématiquement vos reçus boutique et captures d'écran <strong>Alipay / WeChat Pay</strong> comme justificatifs de valeur réelle payée.
-        </div>
-      </div>
-
-      <div class="douane-actions">
-        <button type="button" class="btn btn-primary" id="douane-add-btn">+ Ajouter un achat</button>
-        <button type="button" class="btn btn-secondary" id="douane-export-csv">Copier CSV</button>
-        <button type="button" class="btn btn-secondary" id="douane-export-json">Copier JSON</button>
-        <button type="button" class="btn btn-danger-outline" id="douane-clear-trigger">Tout vider</button>
-      </div>
-
-      <!-- Confirmation inline (sans confirm() natif) -->
-      <div class="inline-confirm hidden" id="douane-clear-confirm" role="alert">
-        <span>Supprimer tous les achats enregistrés ?</span>
-        <div class="inline-confirm-btns">
-          <button type="button" class="btn btn-danger btn-sm" id="douane-clear-yes">Oui, tout vider</button>
-          <button type="button" class="btn btn-secondary btn-sm" id="douane-clear-no">Annuler</button>
-        </div>
-      </div>
-
-      <div class="purchases-list" id="purchases-list"></div>
-
-      <!-- Explication règle douanière FR -->
-      <div class="panel rule-panel">
-        <h2 class="rule-title">Règle douanière française (voyageur aérien)</h2>
-        <ul class="rule-list">
-          <li><strong>Franchise 430 €</strong> par personne (transport aérien/maritime) sur les achats rapportés de hors-UE.</li>
-          <li><strong>Cumulable</strong> pour plusieurs cartes tant que le total retenu reste <strong>&le; 430 €</strong> : le sous-ensemble optimal &le; 430 € est exonéré et le surplus est taxé à <strong>20 % de TVA</strong>.</li>
-          <li><strong>Articles indivisibles :</strong> toute carte unique dont la valeur dépasse <strong>430 €</strong> n'est <em>pas fractionnable</em> — elle est taxée à 20 % sur sa <strong>valeur totale</strong> (elle ne peut pas utiliser les 430 € d'abattement).</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ONGLET 4 : SPOTS (5 BOUTIQUES CLÉS SHANGHAI) -->
+    <!-- ONGLET 3 : SPOTS (5 BOUTIQUES CLÉS SHANGHAI) -->
     <section class="view" id="view-spots" aria-label="5 boutiques clés Shanghai">
       <div class="section-header">
         <h1 class="section-title">Spots TCG Shanghai</h1>
-        <p class="section-subtitle">Adresses chinoises exactes prêtes à coller dans Didi ou Amap (高德地图)</p>
+        <p class="section-subtitle">Adresses anglaises, chinoises, Apple Plans, Google Maps et Didi / Amap</p>
       </div>
 
       <div class="spots-list" id="spots-list"></div>
     </section>
   </main>
 
-  <!-- NAVIGATION FIXE EN BAS (POUCE À UNE MAIN, 4 ONGLETS) -->
+  <!-- NAVIGATION FIXE EN BAS (POUCE À UNE MAIN, 3 ONGLETS) -->
   <nav class="bottom-nav" id="bottom-nav" aria-label="Navigation principale">
     <button type="button" class="nav-item active" data-tab="catalogue" aria-current="page">
       <svg class="nav-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -254,18 +190,6 @@
         <line x1="8" y1="19" x2="16" y2="19"></line>
       </svg>
       <span class="nav-label">Check</span>
-    </button>
-
-    <button type="button" class="nav-item" data-tab="douane">
-      <span class="nav-icon-wrap">
-        <svg class="nav-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <path d="M16 10a4 4 0 0 1-8 0"></path>
-        </svg>
-        <span class="nav-badge hidden" id="nav-douane-badge">0</span>
-      </span>
-      <span class="nav-label">Douane</span>
     </button>
 
     <button type="button" class="nav-item" data-tab="spots">
@@ -301,66 +225,6 @@
     <div class="zoom-stage" id="zoom-stage">
       <img id="zoom-img" src="" alt="" class="zoom-img">
       <div class="zoom-caption" id="zoom-caption"></div>
-    </div>
-  </div>
-
-  <!-- MODALE AJOUT / ÉDITION D'UN ACHAT (PANIER / DOUANE) -->
-  <div class="modal-backdrop hidden" id="purchase-modal" role="dialog" aria-modal="true" aria-labelledby="purchase-modal-title">
-    <div class="modal-sheet bottom-sheet">
-      <div class="modal-header">
-        <div class="modal-header-title" id="purchase-modal-title">Ajouter un achat</div>
-        <button type="button" class="icon-btn" id="purchase-close-btn" aria-label="Fermer">✕</button>
-      </div>
-      <form class="modal-body purchase-form" id="purchase-form">
-        <input type="hidden" id="purchase-edit-id" value="">
-
-        <div class="form-group">
-          <label for="purchase-card-select" class="form-label">Carte achetée</label>
-          <select id="purchase-card-select" class="select-input" required></select>
-        </div>
-
-        <div class="form-group">
-          <span class="form-label">Version</span>
-          <div class="segmented-control" id="purchase-mode-toggle">
-            <button type="button" class="seg-btn active" data-mode="raw">Raw (Loose)</button>
-            <button type="button" class="seg-btn" data-mode="psa10">PSA 10</button>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="purchase-price-cny" class="form-label">Prix réellement payé (CNY ¥)</label>
-          <div class="big-input-wrap">
-            <span class="currency-prefix">¥</span>
-            <input
-              type="text"
-              inputmode="decimal"
-              pattern="[0-9.,]*"
-              id="purchase-price-cny"
-              class="big-num-input"
-              placeholder="Ex: 1200"
-              required
-              autocomplete="off"
-            >
-          </div>
-          <div class="live-eur-hint" id="purchase-eur-hint">Soit 0,00 €</div>
-        </div>
-
-        <div class="form-group">
-          <label for="purchase-note" class="form-label">Note boutique (optionnel)</label>
-          <input
-            type="text"
-            id="purchase-note"
-            class="text-input"
-            placeholder="Ex: Baichuan 3F, paiement Alipay, NM+"
-            maxlength="80"
-          >
-        </div>
-
-        <div class="form-actions">
-          <button type="button" class="btn btn-secondary" id="purchase-cancel-btn">Annuler</button>
-          <button type="submit" class="btn btn-primary" id="purchase-save-btn">Enregistrer</button>
-        </div>
-      </form>
     </div>
   </div>
 

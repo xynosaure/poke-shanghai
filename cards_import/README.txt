@@ -12,7 +12,7 @@ et intégrée au cache hors-ligne de la PWA (sw.js) + data.json.
 Note : ce dossier (hors ce README.txt) est ignoré par Git ; seuls les .webp optimisés
 dans assets/cards/ sont envoyés sur GitHub Pages.
 
-=== LISTE DES 21 NOMS DE FICHIERS EXACTS ===
+=== LISTE DES 22 NOMS DE FICHIERS EXACTS ===
 151c-172-pikachu-gengar     | 皮卡丘 172/151 (惊) — 151C #172/151
 151c-171-pikachu-hope       | 皮卡丘 171/151 (望) — 151C #171/151
 151c-170-pikachu-journey    | 皮卡丘 170/151 (旅) — 151C #170/151
@@ -22,6 +22,7 @@ cs4bc-165-rayquaza-vmax     | 烈空坐VMAX CS4bC 165 — CS4bC #165/132
 cs6bc-150-giratina-v        | 骑拉帝纳V CS6bC 150 — CS6bC #150/131
 csv95c-234-sylveon-ex       | 仙子伊布ex CSV9.5C 234 — CSV9.5C #234/208
 svp-024-magikarp            | 鲤鱼王 024/SV-P — 024/SV-P
+svp-098-charmander          | 小火龙 098/SV-P — 098/SV-P
 cbb7c-307-mistys-psyduck    | 小霞的可达鸭 宝石包7 307 — CBB7C #307 (03 07/07)
 cbb3c-02-meowth             | 喵喵 宝石包3 CBB3C-02 — CBB3C 02 07/07
 30thp-001-bulbasaur         | 妙蛙种子 001/30TH-P — 30TH-P #1

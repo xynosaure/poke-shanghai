@@ -683,6 +683,9 @@
   }
 
   function renderCustomsUI() {
+    if (!document.getElementById('header-customs-btn') && !document.getElementById('douane-summary-panel')) {
+      return;
+    }
     const summary = computeCustomsSummary(state.purchases, state.fxRate);
 
     // 1. Header progress bar
@@ -841,13 +844,6 @@
               </div>
             </div>
           </button>
-          <button
-            type="button"
-            class="card-quick-add"
-            data-quick-add="${escapeHtml(card.id)}"
-            aria-label="Ajouter ${escapeHtml(card.name_fr)} aux achats"
-            title="Ajouter à mes achats"
-          >+</button>
         </article>
       `;
     }).join('');
@@ -1045,7 +1041,6 @@
 
       <!-- Boutons d'action -->
       <div class="modal-actions-grid">
-        <button type="button" class="btn btn-primary" id="modal-add-purchase-btn">+ Ajouter à mes achats</button>
         <button type="button" class="btn btn-secondary" id="modal-copy-query-btn">Copier la recherche</button>
         <button type="button" class="btn btn-blue" id="modal-open-check-btn">Tester dans Check</button>
       </div>
@@ -1390,22 +1385,7 @@
         </div>
         <div class="target-price-cny">≤ ${escapeHtml(fmtCny(d.targetCny30))}</div>
       </div>
-
-      <button type="button" class="btn btn-primary btn-full" id="check-add-cart-btn">
-        + Ajouter cet achat au panier (${escapeHtml(fmtCny(ask))})
-      </button>
     `;
-
-    const addCartBtn = document.getElementById('check-add-cart-btn');
-    if (addCartBtn) {
-      addCartBtn.addEventListener('click', () => {
-        openPurchaseModal({
-          cardId: card.id,
-          mode: state.checkMode,
-          priceCny: Math.round(ask)
-        });
-      });
-    }
   }
 
   // =========================================================================
@@ -1660,8 +1640,6 @@
     if (!listEl) return;
 
     listEl.innerHTML = state.spots.map((spot, idx) => {
-      const tip = spot.negotiation_tip || spot.tip || '';
-      const highlights = spot.highlights || spot.description || '';
       const metroText = [spot.district, spot.metro].filter(Boolean).join(' · ');
       const label = spot.name_cn || spot.name || '';
       const addr = spot.address_cn || spot.address_en || '';
@@ -1687,9 +1665,6 @@
           ${spot.address_en ? `<div class="spot-addr-en">${escapeHtml(spot.address_en)}</div>` : ''}
 
           <div class="spot-addr-cn-box" lang="zh-Hans">${escapeHtml(spot.address_cn || '')}</div>
-
-          ${highlights ? `<div class="spot-addr-en">${escapeHtml(highlights)}</div>` : ''}
-          ${tip ? `<div class="spot-tip"><strong>Astuce terrain :</strong> ${escapeHtml(tip)}</div>` : ''}
 
           <div class="spot-actions">
             <div class="spot-maps-row">
@@ -2086,13 +2061,14 @@
     // Touche Escape pour fermer les overlays / modales sur desktop
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
-      if (!document.getElementById('zoom-overlay').classList.contains('hidden')) {
+      const zoomEl = document.getElementById('zoom-overlay');
+      const vendorEl = document.getElementById('vendor-overlay');
+      const cardModalEl = document.getElementById('card-modal');
+      if (zoomEl && !zoomEl.classList.contains('hidden')) {
         closeZoomOverlay();
-      } else if (!document.getElementById('vendor-overlay').classList.contains('hidden')) {
+      } else if (vendorEl && !vendorEl.classList.contains('hidden')) {
         closeVendorOverlay();
-      } else if (!document.getElementById('purchase-modal').classList.contains('hidden')) {
-        closePurchaseModal();
-      } else if (!document.getElementById('card-modal').classList.contains('hidden')) {
+      } else if (cardModalEl && !cardModalEl.classList.contains('hidden')) {
         closeCardModal();
       }
     });

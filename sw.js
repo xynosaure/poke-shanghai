@@ -1,5 +1,5 @@
 /* Service Worker — Pokémon SH Arbitrage (Zero CDN / Offline-First Shanghai PWA) */
-const CACHE_NAME = 'pkm-sh-v2';
+const CACHE_NAME = 'pkm-sh-v3';
 const DATA_TIMEOUT_MS = 3000;
 
 const CARD_IDS = [
@@ -12,6 +12,7 @@ const CARD_IDS = [
   'cs6bc-150-giratina-v',
   'csv95c-234-sylveon-ex',
   'svp-024-magikarp',
+  'svp-098-charmander',
   'cbb7c-307-mistys-psyduck',
   'cbb3c-02-meowth',
   '30thp-001-bulbasaur',
@@ -38,27 +39,28 @@ const CORE_ASSETS = [
 ];
 
 const CARD_ASSETS = [
-  './assets/cards/151c-172-pikachu-gengar.svg',
-  './assets/cards/151c-171-pikachu-hope.svg',
-  './assets/cards/151c-170-pikachu-journey.svg',
-  './assets/cards/151c-173-pikachu-gather.svg',
-  './assets/cards/cs4ac-173-umbreon-vmax.svg',
-  './assets/cards/cs4bc-165-rayquaza-vmax.svg',
-  './assets/cards/cs6bc-150-giratina-v.svg',
-  './assets/cards/csv95c-234-sylveon-ex.svg',
-  './assets/cards/svp-024-magikarp.svg',
-  './assets/cards/cbb7c-307-mistys-psyduck.svg',
-  './assets/cards/cbb3c-02-meowth.svg',
-  './assets/cards/30thp-001-bulbasaur.svg',
-  './assets/cards/30thp-002-charmander.svg',
-  './assets/cards/30thp-003-squirtle.svg',
-  './assets/cards/cbb2c-01-eevee.svg',
-  './assets/cards/cbb2c-07-leafeon.svg',
-  './assets/cards/cbb2c-09-sylveon.svg',
-  './assets/cards/cbb3c-03-gengar.svg',
-  './assets/cards/cbb3c-15-ceruledge.svg',
-  './assets/cards/svp-001-pikachu-gym.svg',
-  './assets/cards/svp-003-mew-ex-mission.svg'
+  './assets/cards/151c-172-pikachu-gengar.webp',
+  './assets/cards/151c-171-pikachu-hope.webp',
+  './assets/cards/151c-170-pikachu-journey.webp',
+  './assets/cards/151c-173-pikachu-gather.webp',
+  './assets/cards/cs4ac-173-umbreon-vmax.webp',
+  './assets/cards/cs4bc-165-rayquaza-vmax.webp',
+  './assets/cards/cs6bc-150-giratina-v.webp',
+  './assets/cards/csv95c-234-sylveon-ex.webp',
+  './assets/cards/svp-024-magikarp.webp',
+  './assets/cards/svp-098-charmander.webp',
+  './assets/cards/cbb7c-307-mistys-psyduck.webp',
+  './assets/cards/cbb3c-02-meowth.webp',
+  './assets/cards/30thp-001-bulbasaur.webp',
+  './assets/cards/30thp-002-charmander.webp',
+  './assets/cards/30thp-003-squirtle.webp',
+  './assets/cards/cbb2c-01-eevee.webp',
+  './assets/cards/cbb2c-07-leafeon.webp',
+  './assets/cards/cbb2c-09-sylveon.webp',
+  './assets/cards/cbb3c-03-gengar.webp',
+  './assets/cards/cbb3c-15-ceruledge.webp',
+  './assets/cards/svp-001-pikachu-gym.webp',
+  './assets/cards/svp-003-mew-ex-mission.webp'
 ];
 const PRECACHE_URLS = [...CORE_ASSETS, ...CARD_ASSETS];
 
