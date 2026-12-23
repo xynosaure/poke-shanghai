@@ -1,8 +1,13 @@
 /* Service Worker — Pokémon SH Arbitrage (Zero CDN / Offline-First Shanghai PWA) */
-const CACHE_NAME = 'pkm-sh-v3';
+const CACHE_NAME = 'pkm-sh-v4';
 const DATA_TIMEOUT_MS = 3000;
 
 const CARD_IDS = [
+  'cs5bc-suicune-v',
+  'cs6ac-raikou-v',
+  'cs6ac-entei-v',
+  'cs5bc-lucario-vstar',
+  'cs6ac-zamazenta-v',
   '151c-172-pikachu-gengar',
   '151c-171-pikachu-hope',
   '151c-170-pikachu-journey',
@@ -39,6 +44,11 @@ const CORE_ASSETS = [
 ];
 
 const CARD_ASSETS = [
+  './assets/cards/cs5bc-suicune-v.webp',
+  './assets/cards/cs6ac-raikou-v.webp',
+  './assets/cards/cs6ac-entei-v.webp',
+  './assets/cards/cs5bc-lucario-vstar.webp',
+  './assets/cards/cs6ac-zamazenta-v.webp',
   './assets/cards/151c-172-pikachu-gengar.webp',
   './assets/cards/151c-171-pikachu-hope.webp',
   './assets/cards/151c-170-pikachu-journey.webp',

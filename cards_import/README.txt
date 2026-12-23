@@ -12,7 +12,12 @@ et intégrée au cache hors-ligne de la PWA (sw.js) + data.json.
 Note : ce dossier (hors ce README.txt) est ignoré par Git ; seuls les .webp optimisés
 dans assets/cards/ sont envoyés sur GitHub Pages.
 
-=== LISTE DES 22 NOMS DE FICHIERS EXACTS ===
+=== LISTE DES 27 NOMS DE FICHIERS EXACTS ===
+cs5bc-suicune-v             | 水君V CS5bC 156 — CS5bC #156/128
+cs6ac-raikou-v              | 雷公V CS6aC 156 — CS6aC #156/131
+cs6ac-entei-v               | 炎帝V CS6aC 154 — CS6aC #154/131
+cs5bc-lucario-vstar         | 路卡利欧VSTAR CS5bC 158 — CS5bC #158/128
+cs6ac-zamazenta-v           | 藏玛然特V CS6aC 157 — CS6aC #157/131
 151c-172-pikachu-gengar     | 皮卡丘 172/151 (惊) — 151C #172/151
 151c-171-pikachu-hope       | 皮卡丘 171/151 (望) — 151C #171/151
 151c-170-pikachu-journey    | 皮卡丘 170/151 (旅) — 151C #170/151
