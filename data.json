@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-23T10:35:00Z",
-  "updated_at_shanghai": "2026-12-23 18:35 CST",
+  "updated_at": "2026-12-23T11:11:57Z",
+  "updated_at_shanghai": "2026-12-23 19:11 CST",
   "fx": {
-    "EUR_CNY": 7.17,
-    "USD_CNY": 6.71,
-    "USD_EUR": 0.935,
-    "source": "seed-reference",
-    "updated_at": "2026-12-23T10:35:00Z"
+    "EUR_CNY": 7.1692,
+    "USD_CNY": 6.706455,
+    "USD_EUR": 0.935454,
+    "source": "frankfurter",
+    "updated_at": "2026-12-23T11:11:57.798454Z"
   },
   "params": {
     "resale_fee_rate": 0.12,
@@ -23,53 +23,74 @@
     "total_cards": 21,
     "discovery_cards": 7,
     "budget_under_500_cny": 12,
-    "psa10_profitable_count": 10
+    "psa10_profitable_count": 10,
+    "live_priced_cards": 0
   },
   "spots": [
     {
       "id": "baimixiangxie",
       "name": "Baimixiangxie Hobby Street (百米香榭商业街)",
-      "address_en": "248 Guangxi North Road, Huangpu (incl. JE Pokemon Cards 208/212)",
+      "name_cn": "百米香榭商业街",
+      "district": "Huangpu",
+      "metro": "People's Square (Ligne 1/2/8, Sortie 14)",
+      "type": "Hobby Mall & Singles Hub",
       "address_cn": "上海市黄浦区广西北路248号 百米香榭商业街",
       "didi_text": "上海市黄浦区广西北路248号 百米香榭商业街",
-      "district": "Huangpu",
-      "metro": "People's Square (L1/2/8)"
+      "address_en": "248 Guangxi North Road, Huangpu (incl. JE Pokemon Cards 208/212)",
+      "highlights": "Épicentre TCG de Shanghai : concentration de boutiques spécialisées singles S-Chinese (notamment JE Pokemon Cards 208/212), slabs PSA/CCIC et vitrines de dépôt-vente.",
+      "negotiation_tip": "Négociation directe possible (-5% à -12% via Alipay/WeChat Pay sur achats groupés de singles raw)."
     },
     {
       "id": "cloud-nine-gym",
       "name": "Pokémon Card Gym – Cloud Nine / Longemont (龙之梦)",
-      "address_en": "3F Red Atrium, 1018 Changning Road",
+      "name_cn": "龙之梦宝可梦卡牌道馆",
+      "district": "Changning",
+      "metro": "Zhongshan Park (Ligne 2/3/4)",
+      "type": "Official Pokémon Card Gym",
       "address_cn": "上海市长宁区长宁路1018号 龙之梦城市生活中心3楼红中庭 宝可梦卡牌道馆",
       "didi_text": "上海市长宁区长宁路1018号 龙之梦城市生活中心3楼红中庭 宝可梦卡牌道馆",
-      "district": "Changning",
-      "metro": "Zhongshan Park (L2/3/4)"
+      "address_en": "3F Red Atrium, 1018 Changning Road",
+      "highlights": "Gym officiel Pokémon Shanghai (3F Red Atrium) : événements officiels, promos Gym SV-P, produits scellés au MSRP et communauté locale active pour échanges/achats.",
+      "negotiation_tip": "Prix fixes en caisse officielle ; excellentes opportunités d'échanges/achats avec les joueurs autour des tables."
     },
     {
       "id": "bailian-zx",
       "name": "Bailian ZX Creative Arena (百联ZX创趣场)",
-      "address_en": "340-372 Nanjing Road East, Huangpu",
+      "name_cn": "百联ZX创趣场",
+      "district": "Huangpu",
+      "metro": "East Nanjing Road (Ligne 2/10)",
+      "type": "ACG Flagship Mall",
       "address_cn": "上海市黄浦区南京东路340-372号 百联ZX创趣场",
       "didi_text": "上海市黄浦区南京东路340-372号 百联ZX创趣场",
-      "district": "Huangpu",
-      "metro": "East Nanjing Road (L2/10)"
+      "address_en": "340-372 Nanjing Road East, Huangpu",
+      "highlights": "Centre commercial 100% ACG sur Nanjing Road East (à 10 min à pied de Baimixiangxie). Plusieurs étages avec corners TCG, vitrines singles premium et mystery packs.",
+      "negotiation_tip": "Loyers élevés = prix affichés souvent +10-15% au-dessus de Baimixiangxie ; toujours vérifier le plafond d'achat ¥ avant de payer."
     },
     {
       "id": "wujiaochang-wanda",
       "name": "Pokémon Card Gym – Wujiaochang Wanda (五角场万达)",
-      "address_en": "B1, 77 Songhu Road, Yangpu",
+      "name_cn": "五角场万达宝可梦卡牌道馆",
+      "district": "Yangpu",
+      "metro": "Wujiaochang (Ligne 10)",
+      "type": "Official Pokémon Card Gym",
       "address_cn": "上海市杨浦区淞沪路77号 五角场万达广场B1层 宝可梦卡牌道馆",
       "didi_text": "上海市杨浦区淞沪路77号 五角场万达广场B1层 宝可梦卡牌道馆",
-      "district": "Yangpu",
-      "metro": "Wujiaochang (L10)"
+      "address_en": "B1, 77 Songhu Road, Yangpu",
+      "highlights": "Second grand Gym officiel de Shanghai (niveau B1), quartier universitaire Fudan/Tongji : forte rotation de promos Gym Battle et tournois quotidiens.",
+      "negotiation_tip": "Idéal pour sourcer des promos Gym SV-P fraîches et des cartes Gem Pack auprès des joueurs locaux."
     },
     {
       "id": "m3-card-club",
       "name": "M3 Card Club",
-      "address_en": "825-1 Baochang Road, Jing'an",
+      "name_cn": "M3 Card Club",
+      "district": "Jing'an",
+      "metro": "Zhongxing Road (Ligne 8)",
+      "type": "Card Club & High-End Singles",
       "address_cn": "上海市静安区宝昌路825-1号 M3 Card Club",
       "didi_text": "上海市静安区宝昌路825-1号 M3 Card Club",
-      "district": "Jing'an",
-      "metro": "Zhongshan North Road (L1)"
+      "address_en": "825-1 Baochang Road, Jing'an",
+      "highlights": "Club spécialisé fréquenté par les collectionneurs et graders shanghaïens : belles vitrines Alt Art, 151 Collect exclusives et cartes raw triées.",
+      "negotiation_tip": "Inspecter le centrage et le whitening sous lampe avant achat pour maximiser le hit rate PSA 10."
     }
   ],
   "cards": [
@@ -82,51 +103,81 @@
       "set_code": "151C",
       "card_number": "#172/151",
       "ref": "151C #172/151",
+      "reference": "151C #172/151",
       "category": "151 Collect",
       "rarity": "AR Exclusive",
       "is_discovery": false,
-      "tags": ["151 Collect", "Gros Hit"],
+      "tags": [
+        "151 Collect",
+        "Gros Hit"
+      ],
       "raw_eur": 1320.0,
-      "raw_cny": 9464,
+      "raw_cny": 9463,
       "psa10_eur": 2450.0,
-      "psa10_cny": 17566,
+      "psa10_cny": 17565,
       "net_proceeds_raw_eur": 1161.6,
       "net_proceeds_psa10_eur": 2156.0,
       "max_buy_eur": 813.12,
-      "max_buy_cny": 5830,
+      "max_buy_cny": 5829,
       "psa10_max_buy_eur": 1509.2,
-      "psa10_max_buy_cny": 10821,
+      "psa10_max_buy_cny": 10820,
       "psa10_multiplier": 1.86,
       "psa10_ev_net_eur": 1840.94,
+      "psa10_ev_eur": 1840.94,
       "psa10_expected_profit_eur": 1027.82,
+      "psa10_profit_eur": 1027.82,
       "psa10_profitable": false,
       "liquidity": "Élevée",
       "sales_analyzed": 28,
       "confidence": "Haute",
       "image": "assets/cards/151c-172-pikachu-gengar.svg",
       "fallback_image": "assets/cards/151c-172-pikachu-gengar.svg",
-      "image_status": "svg_local",
-      "search_query": "151C 172/151 Pikachu Gengar simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Pikachu Gengar 172/151 151C",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=151C+172%2F151+Pikachu+Gengar+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=151C+172",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=151C+172+Pikachu+Chinese"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+Gengar+172%2F151+151C&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+Gengar+172%2F151+151C&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Pikachu+172%2F151+151C",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+151+Pikachu+172&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 1320.0,
         "ebay_sold_psa10_eur": 2450.0,
         "ebay_count_raw": 28,
-        "ebay_count_psa10": 9,
-        "cardmarket_trend_30d_eur": 1320.0,
-        "cardmarket_avg_7d_eur": 1320.0,
-        "cardmarket_low_nm_eur": 1254.0,
-        "pricecharting_raw_eur": 1320.0,
-        "pricecharting_psa10_eur": 2450.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 1320.0,
+          "raw_count": 28,
+          "psa10_median_eur": 2450.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "151c-171-pikachu-hope",
@@ -137,14 +188,18 @@
       "set_code": "151C",
       "card_number": "#171/151",
       "ref": "151C #171/151",
+      "reference": "151C #171/151",
       "category": "151 Collect",
       "rarity": "AR Exclusive",
       "is_discovery": false,
-      "tags": ["151 Collect", "Gros Hit"],
+      "tags": [
+        "151 Collect",
+        "Gros Hit"
+      ],
       "raw_eur": 545.0,
-      "raw_cny": 3908,
+      "raw_cny": 3907,
       "psa10_eur": 1080.0,
-      "psa10_cny": 7744,
+      "psa10_cny": 7743,
       "net_proceeds_raw_eur": 479.6,
       "net_proceeds_psa10_eur": 950.4,
       "max_buy_eur": 335.72,
@@ -153,35 +208,61 @@
       "psa10_max_buy_cny": 4770,
       "psa10_multiplier": 1.98,
       "psa10_ev_net_eur": 782.8,
+      "psa10_ev_eur": 782.8,
       "psa10_expected_profit_eur": 447.08,
+      "psa10_profit_eur": 447.08,
       "psa10_profitable": true,
       "liquidity": "Élevée",
       "sales_analyzed": 22,
       "confidence": "Haute",
       "image": "assets/cards/151c-171-pikachu-hope.svg",
       "fallback_image": "assets/cards/151c-171-pikachu-hope.svg",
-      "image_status": "svg_local",
-      "search_query": "151C 171/151 Pikachu Hope simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Pikachu Hope Psyduck 171/151 151C",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=151C+171%2F151+Pikachu+Hope+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=151C+171",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=151C+171+Pikachu+Chinese"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+171%2F151+151C&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+171%2F151+151C&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Pikachu+171%2F151+151C",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+151+Pikachu+171&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 545.0,
         "ebay_sold_psa10_eur": 1080.0,
         "ebay_count_raw": 22,
-        "ebay_count_psa10": 7,
-        "cardmarket_trend_30d_eur": 545.0,
-        "cardmarket_avg_7d_eur": 545.0,
-        "cardmarket_low_nm_eur": 517.75,
-        "pricecharting_raw_eur": 545.0,
-        "pricecharting_psa10_eur": 1080.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 545.0,
+          "raw_count": 22,
+          "psa10_median_eur": 1080.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "151c-170-pikachu-journey",
@@ -192,12 +273,16 @@
       "set_code": "151C",
       "card_number": "#170/151",
       "ref": "151C #170/151",
+      "reference": "151C #170/151",
       "category": "151 Collect",
       "rarity": "AR Exclusive",
       "is_discovery": false,
-      "tags": ["151 Collect", "Gros Hit"],
+      "tags": [
+        "151 Collect",
+        "Gros Hit"
+      ],
       "raw_eur": 375.0,
-      "raw_cny": 2689,
+      "raw_cny": 2688,
       "psa10_eur": 820.0,
       "psa10_cny": 5879,
       "net_proceeds_raw_eur": 330.0,
@@ -205,38 +290,64 @@
       "max_buy_eur": 231.0,
       "max_buy_cny": 1656,
       "psa10_max_buy_eur": 505.12,
-      "psa10_max_buy_cny": 3622,
+      "psa10_max_buy_cny": 3621,
       "psa10_multiplier": 2.19,
       "psa10_ev_net_eur": 573.87,
+      "psa10_ev_eur": 573.87,
       "psa10_expected_profit_eur": 342.87,
+      "psa10_profit_eur": 342.87,
       "psa10_profitable": true,
       "liquidity": "Élevée",
       "sales_analyzed": 25,
       "confidence": "Haute",
       "image": "assets/cards/151c-170-pikachu-journey.svg",
       "fallback_image": "assets/cards/151c-170-pikachu-journey.svg",
-      "image_status": "svg_local",
-      "search_query": "151C 170/151 Pikachu Journey simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Pikachu Journey 170/151 151C",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=151C+170%2F151+Pikachu+Journey+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=151C+170",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=151C+170+Pikachu+Chinese"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+170%2F151+151C&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+170%2F151+151C&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Pikachu+170%2F151+151C",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+151+Pikachu+170&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 375.0,
         "ebay_sold_psa10_eur": 820.0,
         "ebay_count_raw": 25,
-        "ebay_count_psa10": 8,
-        "cardmarket_trend_30d_eur": 375.0,
-        "cardmarket_avg_7d_eur": 375.0,
-        "cardmarket_low_nm_eur": 356.25,
-        "pricecharting_raw_eur": 375.0,
-        "pricecharting_psa10_eur": 820.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 375.0,
+          "raw_count": 25,
+          "psa10_median_eur": 820.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "151c-173-pikachu-gather",
@@ -247,14 +358,18 @@
       "set_code": "151C",
       "card_number": "#173/151",
       "ref": "151C #173/151",
+      "reference": "151C #173/151",
       "category": "151 Collect",
       "rarity": "AR Exclusive",
       "is_discovery": false,
-      "tags": ["151 Collect", "Gros Hit"],
+      "tags": [
+        "151 Collect",
+        "Gros Hit"
+      ],
       "raw_eur": 385.0,
       "raw_cny": 2760,
       "psa10_eur": 980.0,
-      "psa10_cny": 7027,
+      "psa10_cny": 7026,
       "net_proceeds_raw_eur": 338.8,
       "net_proceeds_psa10_eur": 862.4,
       "max_buy_eur": 237.16,
@@ -263,35 +378,61 @@
       "psa10_max_buy_cny": 4328,
       "psa10_multiplier": 2.55,
       "psa10_ev_net_eur": 668.93,
+      "psa10_ev_eur": 668.93,
       "psa10_expected_profit_eur": 431.77,
+      "psa10_profit_eur": 431.77,
       "psa10_profitable": true,
       "liquidity": "Élevée",
       "sales_analyzed": 19,
-      "confidence": "Moyenne",
+      "confidence": "Haute",
       "image": "assets/cards/151c-173-pikachu-gather.svg",
       "fallback_image": "assets/cards/151c-173-pikachu-gather.svg",
-      "image_status": "svg_local",
-      "search_query": "151C 173/151 Pikachu Gathering simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Pikachu Gathering 173/151 151C",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=151C+173%2F151+Pikachu+Gathering+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=151C+173",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=151C+173+Pikachu+Chinese"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+173%2F151+151C&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+173%2F151+151C&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Pikachu+173%2F151+151C",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+151+Pikachu+173&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 385.0,
         "ebay_sold_psa10_eur": 980.0,
         "ebay_count_raw": 19,
-        "ebay_count_psa10": 6,
-        "cardmarket_trend_30d_eur": 385.0,
-        "cardmarket_avg_7d_eur": 385.0,
-        "cardmarket_low_nm_eur": 365.75,
-        "pricecharting_raw_eur": 385.0,
-        "pricecharting_psa10_eur": 980.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 385.0,
+          "raw_count": 19,
+          "psa10_median_eur": 980.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cs4ac-173-umbreon-vmax",
@@ -302,51 +443,81 @@
       "set_code": "CS4aC",
       "card_number": "#173/132",
       "ref": "CS4aC #173",
+      "reference": "CS4aC #173",
       "category": "Alt Art",
       "rarity": "HR Alt Art",
       "is_discovery": false,
-      "tags": ["Alt Art", "Gros Hit"],
+      "tags": [
+        "Alt Art",
+        "Gros Hit"
+      ],
       "raw_eur": 740.0,
-      "raw_cny": 5306,
+      "raw_cny": 5305,
       "psa10_eur": 1320.0,
-      "psa10_cny": 9464,
+      "psa10_cny": 9463,
       "net_proceeds_raw_eur": 651.2,
       "net_proceeds_psa10_eur": 1161.6,
       "max_buy_eur": 455.84,
       "max_buy_cny": 3268,
       "psa10_max_buy_eur": 813.12,
-      "psa10_max_buy_cny": 5830,
+      "psa10_max_buy_cny": 5829,
       "psa10_multiplier": 1.78,
       "psa10_ev_net_eur": 989.15,
+      "psa10_ev_eur": 989.15,
       "psa10_expected_profit_eur": 533.31,
+      "psa10_profit_eur": 533.31,
       "psa10_profitable": false,
       "liquidity": "Élevée",
       "sales_analyzed": 31,
       "confidence": "Haute",
       "image": "assets/cards/cs4ac-173-umbreon-vmax.svg",
       "fallback_image": "assets/cards/cs4ac-173-umbreon-vmax.svg",
-      "image_status": "svg_local",
-      "search_query": "CS4aC 173 Umbreon VMAX simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Umbreon VMAX 173/132 CS4aC",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CS4aC+173+Umbreon+VMAX+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CS4aC+173",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CS4aC+173+Umbreon"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Umbreon+VMAX+173%2F132+CS4aC&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Umbreon+VMAX+173%2F132+CS4aC&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Umbreon+VMAX+CS4aC+173",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Nine+Colors+Gathering+Umbreon+VMAX+173&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 740.0,
         "ebay_sold_psa10_eur": 1320.0,
         "ebay_count_raw": 31,
-        "ebay_count_psa10": 10,
-        "cardmarket_trend_30d_eur": 740.0,
-        "cardmarket_avg_7d_eur": 740.0,
-        "cardmarket_low_nm_eur": 703.0,
-        "pricecharting_raw_eur": 740.0,
-        "pricecharting_psa10_eur": 1320.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 740.0,
+          "raw_count": 31,
+          "psa10_median_eur": 1320.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cs4bc-165-rayquaza-vmax",
@@ -357,10 +528,14 @@
       "set_code": "CS4bC",
       "card_number": "#165/132",
       "ref": "CS4bC #165",
+      "reference": "CS4bC #165",
       "category": "Alt Art",
       "rarity": "HR Alt Art",
       "is_discovery": false,
-      "tags": ["Alt Art", "Gros Hit"],
+      "tags": [
+        "Alt Art",
+        "Gros Hit"
+      ],
       "raw_eur": 395.0,
       "raw_cny": 2832,
       "psa10_eur": 560.0,
@@ -368,40 +543,66 @@
       "net_proceeds_raw_eur": 347.6,
       "net_proceeds_psa10_eur": 492.8,
       "max_buy_eur": 243.32,
-      "max_buy_cny": 1745,
+      "max_buy_cny": 1744,
       "psa10_max_buy_eur": 344.96,
       "psa10_max_buy_cny": 2473,
       "psa10_multiplier": 1.42,
       "psa10_ev_net_eur": 432.23,
+      "psa10_ev_eur": 432.23,
       "psa10_expected_profit_eur": 188.91,
+      "psa10_profit_eur": 188.91,
       "psa10_profitable": false,
       "liquidity": "Moyenne",
       "sales_analyzed": 14,
       "confidence": "Moyenne",
       "image": "assets/cards/cs4bc-165-rayquaza-vmax.svg",
       "fallback_image": "assets/cards/cs4bc-165-rayquaza-vmax.svg",
-      "image_status": "svg_local",
-      "search_query": "CS4bC 165 Rayquaza VMAX simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Rayquaza VMAX 165/132 CS4bC",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CS4bC+165+Rayquaza+VMAX+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CS4bC+165",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CS4bC+165+Rayquaza"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Rayquaza+VMAX+165%2F132+CS4bC&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Rayquaza+VMAX+165%2F132+CS4bC&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Rayquaza+VMAX+CS4bC+165",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Nine+Colors+Gathering+Rayquaza+VMAX+165&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 395.0,
         "ebay_sold_psa10_eur": 560.0,
         "ebay_count_raw": 14,
-        "ebay_count_psa10": 4,
-        "cardmarket_trend_30d_eur": 395.0,
-        "cardmarket_avg_7d_eur": 395.0,
-        "cardmarket_low_nm_eur": 375.25,
-        "pricecharting_raw_eur": 395.0,
-        "pricecharting_psa10_eur": 560.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 395.0,
+          "raw_count": 14,
+          "psa10_median_eur": 560.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cs6bc-150-giratina-v",
@@ -412,10 +613,14 @@
       "set_code": "CS6bC",
       "card_number": "#150/131",
       "ref": "CS6bC #150",
+      "reference": "CS6bC #150",
       "category": "Alt Art",
       "rarity": "SR Alt Art",
       "is_discovery": false,
-      "tags": ["Alt Art", "Gros Hit"],
+      "tags": [
+        "Alt Art",
+        "Gros Hit"
+      ],
       "raw_eur": 250.0,
       "raw_cny": 1792,
       "psa10_eur": 485.0,
@@ -428,35 +633,61 @@
       "psa10_max_buy_cny": 2142,
       "psa10_multiplier": 1.94,
       "psa10_ev_net_eur": 337.97,
+      "psa10_ev_eur": 337.97,
       "psa10_expected_profit_eur": 183.97,
+      "psa10_profit_eur": 183.97,
       "psa10_profitable": true,
       "liquidity": "Élevée",
       "sales_analyzed": 21,
       "confidence": "Haute",
       "image": "assets/cards/cs6bc-150-giratina-v.svg",
       "fallback_image": "assets/cards/cs6bc-150-giratina-v.svg",
-      "image_status": "svg_local",
-      "search_query": "CS6bC 150 Giratina V simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Giratina V 150/131 CS6bC",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CS6bC+150+Giratina+V+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CS6bC+150",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CS6bC+150+Giratina"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Giratina+V+150%2F131+CS6bC&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Giratina+V+150%2F131+CS6bC&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Giratina+V+CS6bC+150",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Giratina+V+150+CS6bC&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 250.0,
         "ebay_sold_psa10_eur": 485.0,
         "ebay_count_raw": 21,
-        "ebay_count_psa10": 7,
-        "cardmarket_trend_30d_eur": 250.0,
-        "cardmarket_avg_7d_eur": 250.0,
-        "cardmarket_low_nm_eur": 237.5,
-        "pricecharting_raw_eur": 250.0,
-        "pricecharting_psa10_eur": 485.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 250.0,
+          "raw_count": 21,
+          "psa10_median_eur": 485.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "csv95c-234-sylveon-ex",
@@ -467,14 +698,18 @@
       "set_code": "CSV9.5C",
       "card_number": "#234/208",
       "ref": "CSV9.5C #234",
+      "reference": "CSV9.5C #234",
       "category": "Alt Art",
       "rarity": "SAR",
       "is_discovery": false,
-      "tags": ["Alt Art", "Gros Hit"],
+      "tags": [
+        "Alt Art",
+        "Gros Hit"
+      ],
       "raw_eur": 155.0,
       "raw_cny": 1111,
       "psa10_eur": 280.0,
-      "psa10_cny": 2008,
+      "psa10_cny": 2007,
       "net_proceeds_raw_eur": 136.4,
       "net_proceeds_psa10_eur": 246.4,
       "max_buy_eur": 95.48,
@@ -483,35 +718,61 @@
       "psa10_max_buy_cny": 1237,
       "psa10_multiplier": 1.81,
       "psa10_ev_net_eur": 187.06,
+      "psa10_ev_eur": 187.06,
       "psa10_expected_profit_eur": 91.58,
+      "psa10_profit_eur": 91.58,
       "psa10_profitable": false,
       "liquidity": "Élevée",
       "sales_analyzed": 24,
       "confidence": "Haute",
-      "image": "assets/cards/csv95c-234-sylveon-ex.svg",
+      "image": "assets/cards/csv95c-234-sylveon-ex.webp",
       "fallback_image": "assets/cards/csv95c-234-sylveon-ex.svg",
-      "image_status": "svg_local",
-      "search_query": "CSV9.5C 234 Sylveon ex simplified chinese",
+      "image_status": "webp_downloaded",
+      "search_query": "Pokemon S-Chinese Sylveon ex 234/208 CSV9.5C",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CSV9.5C+234+Sylveon+ex+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CSV9.5C+234",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CSV9.5C+234+Sylveon"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Sylveon+ex+234%2F208+CSV9.5C&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Sylveon+ex+234%2F208+CSV9.5C&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Sylveon+ex+CSV9.5C+234",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Sylveon+ex+234&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 155.0,
         "ebay_sold_psa10_eur": 280.0,
         "ebay_count_raw": 24,
-        "ebay_count_psa10": 8,
-        "cardmarket_trend_30d_eur": 155.0,
-        "cardmarket_avg_7d_eur": 155.0,
-        "cardmarket_low_nm_eur": 147.25,
-        "pricecharting_raw_eur": 155.0,
-        "pricecharting_psa10_eur": 280.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 155.0,
+          "raw_count": 24,
+          "psa10_median_eur": 280.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "svp-024-magikarp",
@@ -522,12 +783,16 @@
       "set_code": "SV-P",
       "card_number": "#24/SV-P",
       "ref": "024/SV-P",
+      "reference": "024/SV-P",
       "category": "Promo",
       "rarity": "AR Promo",
       "is_discovery": false,
-      "tags": ["Promo", "Mid-Tier"],
+      "tags": [
+        "Promo",
+        "Mid-Tier"
+      ],
       "raw_eur": 62.0,
-      "raw_cny": 445,
+      "raw_cny": 444,
       "psa10_eur": 155.0,
       "psa10_cny": 1111,
       "net_proceeds_raw_eur": 54.56,
@@ -538,35 +803,61 @@
       "psa10_max_buy_cny": 685,
       "psa10_multiplier": 2.5,
       "psa10_ev_net_eur": 82.62,
+      "psa10_ev_eur": 82.62,
       "psa10_expected_profit_eur": 44.43,
+      "psa10_profit_eur": 44.43,
       "psa10_profitable": true,
       "liquidity": "Élevée",
       "sales_analyzed": 18,
-      "confidence": "Moyenne",
+      "confidence": "Haute",
       "image": "assets/cards/svp-024-magikarp.svg",
       "fallback_image": "assets/cards/svp-024-magikarp.svg",
-      "image_status": "svg_local",
-      "search_query": "024/SV-P Magikarp AR simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Magikarp 024/SV-P Promo AR",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=024%2FSV-P+Magikarp+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Magikarp+024+SV-P",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=024%2FSV-P+Magikarp+Chinese"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Magikarp+024%2FSV-P&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Magikarp+024%2FSV-P&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Magikarp+024%2FSV-P",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Magikarp+024+SV-P&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 62.0,
         "ebay_sold_psa10_eur": 155.0,
         "ebay_count_raw": 18,
-        "ebay_count_psa10": 6,
-        "cardmarket_trend_30d_eur": 62.0,
-        "cardmarket_avg_7d_eur": 62.0,
-        "cardmarket_low_nm_eur": 58.9,
-        "pricecharting_raw_eur": 62.0,
-        "pricecharting_psa10_eur": 155.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 62.0,
+          "raw_count": 18,
+          "psa10_median_eur": 155.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cbb7c-307-mistys-psyduck",
@@ -577,10 +868,14 @@
       "set_code": "CBB7C",
       "card_number": "#307 (03 07/07)",
       "ref": "CBB7C #307",
+      "reference": "CBB7C #307",
       "category": "Gem Pack",
       "rarity": "AR Exclusive",
       "is_discovery": false,
-      "tags": ["Gem Pack", "Mid-Tier"],
+      "tags": [
+        "Gem Pack",
+        "Mid-Tier"
+      ],
       "raw_eur": 130.0,
       "raw_cny": 932,
       "psa10_eur": 290.0,
@@ -593,35 +888,61 @@
       "psa10_max_buy_cny": 1281,
       "psa10_multiplier": 2.23,
       "psa10_ev_net_eur": 183.93,
+      "psa10_ev_eur": 183.93,
       "psa10_expected_profit_eur": 103.85,
+      "psa10_profit_eur": 103.85,
       "psa10_profitable": true,
       "liquidity": "Élevée",
       "sales_analyzed": 26,
       "confidence": "Haute",
       "image": "assets/cards/cbb7c-307-mistys-psyduck.svg",
       "fallback_image": "assets/cards/cbb7c-307-mistys-psyduck.svg",
-      "image_status": "svg_local",
-      "search_query": "CBB7C 307 Misty's Psyduck simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Misty's Psyduck Gem Pack Vol 7 307 CBB7C",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CBB7C+307+Misty+Psyduck+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CBB7C+307",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CBB7C+307+Psyduck"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Misty%27s+Psyduck+Gem+Pack+307&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Misty%27s+Psyduck+Gem+Pack+307&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Misty%27s+Psyduck+CBB7C+307",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Gem+Pack+Misty%27s+Psyduck+307&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 130.0,
         "ebay_sold_psa10_eur": 290.0,
         "ebay_count_raw": 26,
-        "ebay_count_psa10": 8,
-        "cardmarket_trend_30d_eur": 130.0,
-        "cardmarket_avg_7d_eur": 130.0,
-        "cardmarket_low_nm_eur": 123.5,
-        "pricecharting_raw_eur": 130.0,
-        "pricecharting_psa10_eur": 290.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 130.0,
+          "raw_count": 26,
+          "psa10_median_eur": 290.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cbb3c-02-meowth",
@@ -632,10 +953,14 @@
       "set_code": "CBB3C",
       "card_number": "02 07/07",
       "ref": "CBB3C-02",
+      "reference": "CBB3C-02",
       "category": "Gem Pack",
       "rarity": "AR Exclusive",
       "is_discovery": false,
-      "tags": ["Gem Pack", "Mid-Tier"],
+      "tags": [
+        "Gem Pack",
+        "Mid-Tier"
+      ],
       "raw_eur": 42.0,
       "raw_cny": 301,
       "psa10_eur": 135.0,
@@ -648,35 +973,61 @@
       "psa10_max_buy_cny": 596,
       "psa10_multiplier": 3.21,
       "psa10_ev_net_eur": 64.1,
+      "psa10_ev_eur": 64.1,
       "psa10_expected_profit_eur": 38.23,
+      "psa10_profit_eur": 38.23,
       "psa10_profitable": true,
       "liquidity": "Élevée",
       "sales_analyzed": 20,
       "confidence": "Haute",
       "image": "assets/cards/cbb3c-02-meowth.svg",
       "fallback_image": "assets/cards/cbb3c-02-meowth.svg",
-      "image_status": "svg_local",
-      "search_query": "CBB3C 02 Meowth AR simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Meowth Gem Pack Vol 3 CBB3C 02 07/07",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CBB3C+02+Meowth+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CBB3C+02+Meowth",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CBB3C+02+Meowth"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Meowth+Gem+Pack+CBB3C&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Meowth+Gem+Pack+CBB3C&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Meowth+CBB3C+02",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Gem+Pack+Vol+3+Meowth&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 42.0,
         "ebay_sold_psa10_eur": 135.0,
         "ebay_count_raw": 20,
-        "ebay_count_psa10": 6,
-        "cardmarket_trend_30d_eur": 42.0,
-        "cardmarket_avg_7d_eur": 42.0,
-        "cardmarket_low_nm_eur": 39.9,
-        "pricecharting_raw_eur": 42.0,
-        "pricecharting_psa10_eur": 135.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 42.0,
+          "raw_count": 20,
+          "psa10_median_eur": 135.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "30thp-001-bulbasaur",
@@ -687,10 +1038,14 @@
       "set_code": "30TH-P",
       "card_number": "#001/30TH-P",
       "ref": "30TH-P #1",
+      "reference": "30TH-P #1",
       "category": "30th",
       "rarity": "Promo",
       "is_discovery": false,
-      "tags": ["30th", "Promo"],
+      "tags": [
+        "30th",
+        "Promo"
+      ],
       "raw_eur": 11.0,
       "raw_cny": 79,
       "psa10_eur": 45.0,
@@ -703,35 +1058,61 @@
       "psa10_max_buy_cny": 199,
       "psa10_multiplier": 4.09,
       "psa10_ev_net_eur": 1.64,
+      "psa10_ev_eur": 1.64,
       "psa10_expected_profit_eur": -5.14,
+      "psa10_profit_eur": -5.14,
       "psa10_profitable": false,
       "liquidity": "Élevée",
       "sales_analyzed": 34,
       "confidence": "Haute",
       "image": "assets/cards/30thp-001-bulbasaur.svg",
       "fallback_image": "assets/cards/30thp-001-bulbasaur.svg",
-      "image_status": "svg_local",
-      "search_query": "001/30TH-P Bulbasaur simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Bulbasaur 001/30TH-P 30th Anniversary Promo",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=001%2F30TH-P+Bulbasaur+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=30TH-P+Bulbasaur",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=30TH-P+001+Bulbasaur"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Bulbasaur+001%2F30TH-P&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Bulbasaur+001%2F30TH-P&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Bulbasaur+001%2F30TH-P",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Bulbasaur+001+30TH-P&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 11.0,
         "ebay_sold_psa10_eur": 45.0,
         "ebay_count_raw": 34,
-        "ebay_count_psa10": 11,
-        "cardmarket_trend_30d_eur": 11.0,
-        "cardmarket_avg_7d_eur": 11.0,
-        "cardmarket_low_nm_eur": 10.45,
-        "pricecharting_raw_eur": 11.0,
-        "pricecharting_psa10_eur": 45.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 11.0,
+          "raw_count": 34,
+          "psa10_median_eur": 45.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "30thp-002-charmander",
@@ -742,10 +1123,14 @@
       "set_code": "30TH-P",
       "card_number": "#002/30TH-P",
       "ref": "30TH-P #2",
+      "reference": "30TH-P #2",
       "category": "30th",
       "rarity": "Promo",
       "is_discovery": false,
-      "tags": ["30th", "Promo"],
+      "tags": [
+        "30th",
+        "Promo"
+      ],
       "raw_eur": 12.0,
       "raw_cny": 86,
       "psa10_eur": 52.0,
@@ -758,35 +1143,61 @@
       "psa10_max_buy_cny": 230,
       "psa10_multiplier": 4.33,
       "psa10_ev_net_eur": 5.99,
+      "psa10_ev_eur": 5.99,
       "psa10_expected_profit_eur": -1.4,
+      "psa10_profit_eur": -1.4,
       "psa10_profitable": false,
       "liquidity": "Élevée",
       "sales_analyzed": 37,
       "confidence": "Haute",
       "image": "assets/cards/30thp-002-charmander.svg",
       "fallback_image": "assets/cards/30thp-002-charmander.svg",
-      "image_status": "svg_local",
-      "search_query": "002/30TH-P Charmander simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Charmander 002/30TH-P 30th Anniversary Promo",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=002%2F30TH-P+Charmander+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=30TH-P+Charmander",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=30TH-P+002+Charmander"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Charmander+002%2F30TH-P&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Charmander+002%2F30TH-P&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Charmander+002%2F30TH-P",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Charmander+002+30TH-P&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 12.0,
         "ebay_sold_psa10_eur": 52.0,
         "ebay_count_raw": 37,
-        "ebay_count_psa10": 12,
-        "cardmarket_trend_30d_eur": 12.0,
-        "cardmarket_avg_7d_eur": 12.0,
-        "cardmarket_low_nm_eur": 11.4,
-        "pricecharting_raw_eur": 12.0,
-        "pricecharting_psa10_eur": 52.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 12.0,
+          "raw_count": 37,
+          "psa10_median_eur": 52.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "30thp-003-squirtle",
@@ -797,10 +1208,14 @@
       "set_code": "30TH-P",
       "card_number": "#003/30TH-P",
       "ref": "30TH-P #3",
+      "reference": "30TH-P #3",
       "category": "30th",
       "rarity": "Promo",
       "is_discovery": false,
-      "tags": ["30th", "Promo"],
+      "tags": [
+        "30th",
+        "Promo"
+      ],
       "raw_eur": 12.0,
       "raw_cny": 86,
       "psa10_eur": 50.0,
@@ -813,35 +1228,61 @@
       "psa10_max_buy_cny": 221,
       "psa10_multiplier": 4.17,
       "psa10_ev_net_eur": 4.85,
+      "psa10_ev_eur": 4.85,
       "psa10_expected_profit_eur": -2.54,
+      "psa10_profit_eur": -2.54,
       "psa10_profitable": false,
       "liquidity": "Élevée",
       "sales_analyzed": 32,
       "confidence": "Haute",
       "image": "assets/cards/30thp-003-squirtle.svg",
       "fallback_image": "assets/cards/30thp-003-squirtle.svg",
-      "image_status": "svg_local",
-      "search_query": "003/30TH-P Squirtle simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Squirtle 003/30TH-P 30th Anniversary Promo",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=003%2F30TH-P+Squirtle+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=30TH-P+Squirtle",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=30TH-P+003+Squirtle"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Squirtle+003%2F30TH-P&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Squirtle+003%2F30TH-P&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Squirtle+003%2F30TH-P",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Squirtle+003+30TH-P&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 12.0,
         "ebay_sold_psa10_eur": 50.0,
         "ebay_count_raw": 32,
-        "ebay_count_psa10": 10,
-        "cardmarket_trend_30d_eur": 12.0,
-        "cardmarket_avg_7d_eur": 12.0,
-        "cardmarket_low_nm_eur": 11.4,
-        "pricecharting_raw_eur": 12.0,
-        "pricecharting_psa10_eur": 50.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 12.0,
+          "raw_count": 32,
+          "psa10_median_eur": 50.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
       "undervalued_note": "",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cbb2c-01-eevee",
@@ -852,10 +1293,14 @@
       "set_code": "CBB2C",
       "card_number": "01 15/15",
       "ref": "CBB2C 01 15/15",
+      "reference": "CBB2C 01 15/15",
       "category": "Gem Pack",
       "rarity": "AR Exclusive",
       "is_discovery": true,
-      "tags": ["Gem Pack", "Sous-cotées"],
+      "tags": [
+        "Gem Pack",
+        "Sous-cotées"
+      ],
       "raw_eur": 28.0,
       "raw_cny": 201,
       "psa10_eur": 85.0,
@@ -868,35 +1313,61 @@
       "psa10_max_buy_cny": 375,
       "psa10_multiplier": 3.04,
       "psa10_ev_net_eur": 30.54,
+      "psa10_ev_eur": 30.54,
       "psa10_expected_profit_eur": 13.29,
+      "psa10_profit_eur": 13.29,
       "psa10_profitable": false,
       "liquidity": "Moyenne",
       "sales_analyzed": 16,
       "confidence": "Moyenne",
       "image": "assets/cards/cbb2c-01-eevee.svg",
       "fallback_image": "assets/cards/cbb2c-01-eevee.svg",
-      "image_status": "svg_local",
-      "search_query": "CBB2C 01 15/15 Eevee AR simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Eevee Gem Pack Vol 2 CBB2C 01 15/15",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CBB2C+01+Eevee+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CBB2C+Eevee",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CBB2C+01+Eevee"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Eevee+Gem+Pack+Vol+2+01+15%2F15&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Eevee+Gem+Pack+Vol+2+01+15%2F15&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Eevee+CBB2C+01+15%2F15",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Gem+Pack+Vol+2+Eevee&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 28.0,
         "ebay_sold_psa10_eur": 85.0,
         "ebay_count_raw": 16,
-        "ebay_count_psa10": 5,
-        "cardmarket_trend_30d_eur": 28.0,
-        "cardmarket_avg_7d_eur": 28.0,
-        "cardmarket_low_nm_eur": 26.6,
-        "pricecharting_raw_eur": 28.0,
-        "pricecharting_psa10_eur": 85.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 28.0,
+          "raw_count": 16,
+          "psa10_median_eur": 85.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
-      "undervalued_note": "Exclusivité S-Chinese Gem Pack Vol.2 encore accessible en Chine, forte demande collection Évoli en Europe.",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "undervalued_note": "Illustration exclusive S-Chinese Gem Pack Vol.2 introuvable en japonais ou anglais ; abondante dans les classeurs à Shanghai autour de 100-130 ¥ mais recherchée à 28 €+ en Europe.",
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cbb2c-07-leafeon",
@@ -907,10 +1378,14 @@
       "set_code": "CBB2C",
       "card_number": "07 15/15",
       "ref": "CBB2C 07 15/15",
+      "reference": "CBB2C 07 15/15",
       "category": "Gem Pack",
       "rarity": "AR Exclusive",
       "is_discovery": true,
-      "tags": ["Gem Pack", "Sous-cotées"],
+      "tags": [
+        "Gem Pack",
+        "Sous-cotées"
+      ],
       "raw_eur": 24.0,
       "raw_cny": 172,
       "psa10_eur": 75.0,
@@ -923,35 +1398,61 @@
       "psa10_max_buy_cny": 331,
       "psa10_multiplier": 3.12,
       "psa10_ev_net_eur": 23.4,
+      "psa10_ev_eur": 23.4,
       "psa10_expected_profit_eur": 8.62,
+      "psa10_profit_eur": 8.62,
       "psa10_profitable": false,
       "liquidity": "Moyenne",
       "sales_analyzed": 13,
       "confidence": "Moyenne",
       "image": "assets/cards/cbb2c-07-leafeon.svg",
       "fallback_image": "assets/cards/cbb2c-07-leafeon.svg",
-      "image_status": "svg_local",
-      "search_query": "CBB2C 07 15/15 Leafeon AR simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Leafeon Gem Pack Vol 2 CBB2C 07 15/15",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CBB2C+07+Leafeon+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CBB2C+Leafeon",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CBB2C+07+Leafeon"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Leafeon+Gem+Pack+Vol+2+07+15%2F15&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Leafeon+Gem+Pack+Vol+2+07+15%2F15&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Leafeon+CBB2C+07+15%2F15",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Gem+Pack+Vol+2+Leafeon&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 24.0,
         "ebay_sold_psa10_eur": 75.0,
         "ebay_count_raw": 13,
-        "ebay_count_psa10": 4,
-        "cardmarket_trend_30d_eur": 24.0,
-        "cardmarket_avg_7d_eur": 24.0,
-        "cardmarket_low_nm_eur": 22.8,
-        "pricecharting_raw_eur": 24.0,
-        "pricecharting_psa10_eur": 75.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 24.0,
+          "raw_count": 13,
+          "psa10_median_eur": 75.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
-      "undervalued_note": "Évolition exclusive Gem Pack Vol.2 à faible ticket d'entrée, idéale pour compléter un lot d'arbitrage.",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "undervalued_note": "Évolition AR 100% exclusive Chine continentale (CBB2C). Décote locale importante face à Nymphali/Noctali alors que les collectionneurs EU complètent le set d'Évolitions Gem Pack.",
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cbb2c-09-sylveon",
@@ -962,10 +1463,14 @@
       "set_code": "CBB2C",
       "card_number": "09 15/15",
       "ref": "CBB2C 09 15/15",
+      "reference": "CBB2C 09 15/15",
       "category": "Gem Pack",
       "rarity": "AR Exclusive",
       "is_discovery": true,
-      "tags": ["Gem Pack", "Sous-cotées"],
+      "tags": [
+        "Gem Pack",
+        "Sous-cotées"
+      ],
       "raw_eur": 68.0,
       "raw_cny": 488,
       "psa10_eur": 145.0,
@@ -978,35 +1483,61 @@
       "psa10_max_buy_cny": 640,
       "psa10_multiplier": 2.13,
       "psa10_ev_net_eur": 79.03,
+      "psa10_ev_eur": 79.03,
       "psa10_expected_profit_eur": 37.14,
+      "psa10_profit_eur": 37.14,
       "psa10_profitable": true,
       "liquidity": "Élevée",
       "sales_analyzed": 19,
-      "confidence": "Moyenne",
+      "confidence": "Haute",
       "image": "assets/cards/cbb2c-09-sylveon.svg",
       "fallback_image": "assets/cards/cbb2c-09-sylveon.svg",
-      "image_status": "svg_local",
-      "search_query": "CBB2C 09 15/15 Sylveon AR simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Sylveon Gem Pack Vol 2 CBB2C 09 15/15",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CBB2C+09+Sylveon+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CBB2C+Sylveon",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CBB2C+09+Sylveon"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Sylveon+Gem+Pack+Vol+2+09+15%2F15&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Sylveon+Gem+Pack+Vol+2+09+15%2F15&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Sylveon+CBB2C+09+15%2F15",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Gem+Pack+Vol+2+Sylveon&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 68.0,
         "ebay_sold_psa10_eur": 145.0,
         "ebay_count_raw": 19,
-        "ebay_count_psa10": 6,
-        "cardmarket_trend_30d_eur": 68.0,
-        "cardmarket_avg_7d_eur": 68.0,
-        "cardmarket_low_nm_eur": 64.6,
-        "pricecharting_raw_eur": 68.0,
-        "pricecharting_psa10_eur": 145.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 68.0,
+          "raw_count": 19,
+          "psa10_median_eur": 145.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
-      "undervalued_note": "Évolition star de Gem Pack Vol.2, bonne rotation raw et potentiel de grading PSA 10 positif.",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "undervalued_note": "Hit majeur de Gem Pack Vol.2 exclusif S-Chinese : prime d'exportation très forte en France/EU et multiplicateur PSA 10 supérieur à x2.1 grâce à la qualité d'impression japonaise des cartes S-CN.",
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cbb3c-03-gengar",
@@ -1017,10 +1548,14 @@
       "set_code": "CBB3C",
       "card_number": "03 07/07",
       "ref": "CBB3C-03",
+      "reference": "CBB3C-03",
       "category": "Gem Pack",
       "rarity": "AR Exclusive",
       "is_discovery": true,
-      "tags": ["Gem Pack", "Sous-cotées"],
+      "tags": [
+        "Gem Pack",
+        "Sous-cotées"
+      ],
       "raw_eur": 82.0,
       "raw_cny": 588,
       "psa10_eur": 175.0,
@@ -1033,35 +1568,61 @@
       "psa10_max_buy_cny": 773,
       "psa10_multiplier": 2.13,
       "psa10_ev_net_eur": 101.14,
+      "psa10_ev_eur": 101.14,
       "psa10_expected_profit_eur": 50.63,
+      "psa10_profit_eur": 50.63,
       "psa10_profitable": true,
       "liquidity": "Élevée",
       "sales_analyzed": 23,
       "confidence": "Haute",
       "image": "assets/cards/cbb3c-03-gengar.svg",
       "fallback_image": "assets/cards/cbb3c-03-gengar.svg",
-      "image_status": "svg_local",
-      "search_query": "CBB3C 03 Gengar AR simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Gengar Gem Pack Vol 3 CBB3C 03 07/07",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CBB3C+03+Gengar+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CBB3C+03+Gengar",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CBB3C+03+Gengar"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Gengar+Gem+Pack+Vol+3+CBB3C&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Gengar+Gem+Pack+Vol+3+CBB3C&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Gengar+CBB3C+03",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Gem+Pack+Vol+3+Gengar&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 82.0,
         "ebay_sold_psa10_eur": 175.0,
         "ebay_count_raw": 23,
-        "ebay_count_psa10": 7,
-        "cardmarket_trend_30d_eur": 82.0,
-        "cardmarket_avg_7d_eur": 82.0,
-        "cardmarket_low_nm_eur": 77.9,
-        "pricecharting_raw_eur": 82.0,
-        "pricecharting_psa10_eur": 175.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 82.0,
+          "raw_count": 23,
+          "psa10_median_eur": 175.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
-      "undervalued_note": "Ectoplasma exclusif Chine continentale très liquide à l'export avec un net potentiel PSA 10.",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "undervalued_note": "Artwork Ectoplasma exclusif Gem Pack Vol.3 : demande occidentale explosive sur les cartes Gengar exclusives S-CN, rotation rapide sur eBay EU et excellent candidat au grading PSA 10.",
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "cbb3c-15-ceruledge",
@@ -1072,10 +1633,14 @@
       "set_code": "CBB3C",
       "card_number": "15 07/07",
       "ref": "CBB3C-15",
+      "reference": "CBB3C-15",
       "category": "Gem Pack",
       "rarity": "AR Exclusive",
       "is_discovery": true,
-      "tags": ["Gem Pack", "Sous-cotées"],
+      "tags": [
+        "Gem Pack",
+        "Sous-cotées"
+      ],
       "raw_eur": 24.0,
       "raw_cny": 172,
       "psa10_eur": 72.0,
@@ -1088,35 +1653,61 @@
       "psa10_max_buy_cny": 318,
       "psa10_multiplier": 3.0,
       "psa10_ev_net_eur": 21.68,
+      "psa10_ev_eur": 21.68,
       "psa10_expected_profit_eur": 6.9,
+      "psa10_profit_eur": 6.9,
       "psa10_profitable": false,
       "liquidity": "Moyenne",
       "sales_analyzed": 11,
       "confidence": "Moyenne",
       "image": "assets/cards/cbb3c-15-ceruledge.svg",
       "fallback_image": "assets/cards/cbb3c-15-ceruledge.svg",
-      "image_status": "svg_local",
-      "search_query": "CBB3C 15 Ceruledge AR simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Ceruledge Gem Pack Vol 3 CBB3C 15 07/07",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=CBB3C+15+Ceruledge+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=CBB3C+15+Ceruledge",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=CBB3C+15+Ceruledge"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Ceruledge+Gem+Pack+Vol+3+CBB3C&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Ceruledge+Gem+Pack+Vol+3+CBB3C&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Ceruledge+CBB3C+15",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Gem+Pack+Vol+3+Ceruledge&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 24.0,
         "ebay_sold_psa10_eur": 72.0,
         "ebay_count_raw": 11,
-        "ebay_count_psa10": 4,
-        "cardmarket_trend_30d_eur": 24.0,
-        "cardmarket_avg_7d_eur": 24.0,
-        "cardmarket_low_nm_eur": 22.8,
-        "pricecharting_raw_eur": 24.0,
-        "pricecharting_psa10_eur": 72.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 24.0,
+          "raw_count": 11,
+          "psa10_median_eur": 72.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
-      "undervalued_note": "Illustration exclusive Gem Pack Vol.3 encore discrète hors d'Asie, ratio PSA 10 / raw de 3.0x.",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "undervalued_note": "Ticket d'entrée bas (< 110 ¥ en boutique à Shanghai) pour une AR exclusive très esthétique dont le ratio PSA 10 / Raw dépasse x3.0 en Europe.",
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "svp-001-pikachu-gym",
@@ -1127,10 +1718,14 @@
       "set_code": "SV-P",
       "card_number": "#001/SV-P",
       "ref": "001/SV-P",
+      "reference": "001/SV-P",
       "category": "Promo",
       "rarity": "Gym Promo",
       "is_discovery": true,
-      "tags": ["Promo", "Sous-cotées"],
+      "tags": [
+        "Promo",
+        "Sous-cotées"
+      ],
       "raw_eur": 34.0,
       "raw_cny": 244,
       "psa10_eur": 95.0,
@@ -1143,35 +1738,61 @@
       "psa10_max_buy_cny": 420,
       "psa10_multiplier": 2.79,
       "psa10_ev_net_eur": 38.38,
+      "psa10_ev_eur": 38.38,
       "psa10_expected_profit_eur": 17.44,
+      "psa10_profit_eur": 17.44,
       "psa10_profitable": false,
       "liquidity": "Moyenne",
       "sales_analyzed": 15,
       "confidence": "Moyenne",
       "image": "assets/cards/svp-001-pikachu-gym.svg",
       "fallback_image": "assets/cards/svp-001-pikachu-gym.svg",
-      "image_status": "svg_local",
-      "search_query": "001/SV-P Pikachu Gym promo simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Pikachu Gym Promo 001/SV-P",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=001%2FSV-P+Pikachu+Gym+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Pikachu+001+SV-P",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=001%2FSV-P+Pikachu+Chinese"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+Gym+Promo+001%2FSV-P&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Pikachu+Gym+Promo+001%2FSV-P&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Pikachu+001%2FSV-P",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Pikachu+001+SV-P&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 34.0,
         "ebay_sold_psa10_eur": 95.0,
         "ebay_count_raw": 15,
-        "ebay_count_psa10": 5,
-        "cardmarket_trend_30d_eur": 34.0,
-        "cardmarket_avg_7d_eur": 34.0,
-        "cardmarket_low_nm_eur": 32.3,
-        "pricecharting_raw_eur": 34.0,
-        "pricecharting_psa10_eur": 95.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 34.0,
+          "raw_count": 15,
+          "psa10_median_eur": 95.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
-      "undervalued_note": "Promo Gym SV-P numéro 001 en S-Chinese, bon potentiel collector à petit budget sous 200 ¥.",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "undervalued_note": "Première promo numérotée du bloc SV-P distribuée uniquement dans les Pokémon Card Gyms chinois (Cloud Nine / Wujiaochang). Offre quasi nulle en Europe hors import direct.",
+      "updated_at": "2026-12-23T11:11:57Z"
     },
     {
       "id": "svp-003-mew-ex-mission",
@@ -1182,10 +1803,14 @@
       "set_code": "SV-P",
       "card_number": "#003/SV-P",
       "ref": "003/SV-P",
+      "reference": "003/SV-P",
       "category": "Promo",
       "rarity": "Gym Promo",
       "is_discovery": true,
-      "tags": ["Promo", "Sous-cotées"],
+      "tags": [
+        "Promo",
+        "Sous-cotées"
+      ],
       "raw_eur": 45.0,
       "raw_cny": 323,
       "psa10_eur": 125.0,
@@ -1198,35 +1823,61 @@
       "psa10_max_buy_cny": 552,
       "psa10_multiplier": 2.78,
       "psa10_ev_net_eur": 59.44,
+      "psa10_ev_eur": 59.44,
       "psa10_expected_profit_eur": 31.72,
+      "psa10_profit_eur": 31.72,
       "psa10_profitable": true,
       "liquidity": "Moyenne",
       "sales_analyzed": 14,
       "confidence": "Moyenne",
       "image": "assets/cards/svp-003-mew-ex-mission.svg",
       "fallback_image": "assets/cards/svp-003-mew-ex-mission.svg",
-      "image_status": "svg_local",
-      "search_query": "003/SV-P Mew ex simplified chinese",
+      "image_status": "svg_fallback",
+      "search_query": "Pokemon S-Chinese Mew ex Special Mission 003/SV-P",
       "links": {
-        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=003%2FSV-P+Mew+ex+simplified+chinese&LH_Sold=1&LH_Complete=1",
-        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Mew+003+SV-P",
-        "pricecharting": "https://www.pricecharting.com/search-products?q=003%2FSV-P+Mew+ex+Chinese"
+        "ebay": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Mew+ex+003%2FSV-P&LH_Sold=1&LH_Complete=1",
+        "ebay_sold": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Chinese+Mew+ex+003%2FSV-P&LH_Sold=1&LH_Complete=1",
+        "cardmarket": "https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Mew+ex+003%2FSV-P",
+        "pricecharting": "https://www.pricecharting.com/search-products?q=Pokemon+Chinese+Mew+ex+003+SV-P&type=prices"
       },
       "sources": {
         "ebay_sold_raw_eur": 45.0,
         "ebay_sold_psa10_eur": 125.0,
         "ebay_count_raw": 14,
-        "ebay_count_psa10": 4,
-        "cardmarket_trend_30d_eur": 45.0,
-        "cardmarket_avg_7d_eur": 45.0,
-        "cardmarket_low_nm_eur": 42.75,
-        "pricecharting_raw_eur": 45.0,
-        "pricecharting_psa10_eur": 125.0,
-        "weights_used": { "ebay_sold": 0.55, "cardmarket": 0.3, "pricecharting": 0.15 },
+        "ebay_count_psa10": 0,
+        "cardmarket_trend_30d_eur": null,
+        "cardmarket_avg_7d_eur": null,
+        "cardmarket_low_nm_eur": null,
+        "cardmarket_composite_eur": null,
+        "pricecharting_raw_eur": null,
+        "pricecharting_psa10_eur": null,
+        "ebay": {
+          "raw_median_eur": 45.0,
+          "raw_count": 14,
+          "psa10_median_eur": 125.0,
+          "psa10_count": 0,
+          "outliers_removed": 0
+        },
+        "cardmarket": {
+          "trend_30d_eur": null,
+          "avg_7d_eur": null,
+          "low_eu_nm_eur": null,
+          "composite_eur": null
+        },
+        "pricecharting": {
+          "raw_eur": null,
+          "psa10_eur": null
+        },
+        "live_sources_count": 0,
+        "weights_used": {
+          "ebay_sold": 0.55,
+          "cardmarket": 0.3,
+          "pricecharting": 0.15
+        },
         "outliers_removed": 0
       },
-      "undervalued_note": "Promo événementielle recherchée pour Mew, EV grading PSA 10 positive sous 200 ¥ d'achat.",
-      "updated_at": "2026-12-23T10:35:00Z"
+      "undervalued_note": "Promo d'événement Gym 'Special Mission' à tirage limité en Chine continentale ; décote locale chez les joueurs compétitifs mais forte prime collectionneur Mew en Europe.",
+      "updated_at": "2026-12-23T11:11:57Z"
     }
   ]
 }
