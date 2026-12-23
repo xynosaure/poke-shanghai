@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 448" width="320" height="448">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d2230"/>
+      <stop offset="100%" stop-color="#080f17"/>
+    </linearGradient>
+    <linearGradient id="beach" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e7490" stop-opacity="0.55"/>
+      <stop offset="58%" stop-color="#0891b2" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#92400e" stop-opacity="0.42"/>
+    </linearGradient>
+    <clipPath id="artClip"><rect x="22" y="54" width="276" height="260" rx="14"/></clipPath>
+  </defs>
+
+  <rect width="320" height="448" rx="20" fill="url(#frame)"/>
+  <rect x="6" y="6" width="308" height="436" rx="15" fill="url(#cardBg)"/>
+
+  <rect x="22" y="20" width="92" height="22" rx="11" fill="#0d2633" stroke="#22d3ee" stroke-width="1"/>
+  <text x="68" y="34.5" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9.5" font-weight="800" letter-spacing="1" fill="#67e8f9">S-CHINESE</text>
+  <rect x="228" y="20" width="70" height="22" rx="11" fill="#17242e" stroke="#facc15" stroke-width="1"/>
+  <text x="263" y="34.5" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" font-weight="800" letter-spacing="0.6" fill="#fde047">CBB7C</text>
+
+  <g clip-path="url(#artClip)">
+    <rect x="22" y="54" width="276" height="260" fill="url(#beach)"/>
+
+    <!-- Gem Pack Prism Sun & Facets -->
+    <circle cx="222" cy="108" r="32" fill="#fde047" opacity="0.88"/>
+    <polygon points="84,82 104,96 84,110 64,96" fill="#67e8f9" opacity="0.32"/>
+    <polygon points="256,158 270,168 256,178 242,168" fill="#fef08a" opacity="0.35"/>
+
+    <!-- Ocean & Shore -->
+    <path d="M22 204 Q92 188 160 206 T298 202 L298 260 L22 260 Z" fill="#0284c7" opacity="0.72"/>
+    <path d="M22 248 Q120 228 214 252 T298 246 L298 314 L22 314 Z" fill="#d97706" opacity="0.45"/>
+    <path d="M22 246 Q120 226 214 250 T298 244" fill="none" stroke="#e0f2fe" stroke-width="3" opacity="0.65"/>
+
+    <!-- Stylized Psyduck Silhouette -->
+    <g transform="translate(148,184)">
+      <path d="M-12 -32 L-4 -50 L4 -30 L12 -52 L16 -28" fill="none" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="0" cy="44" rx="34" ry="30" fill="#facc15"/>
+      <circle cx="0" cy="-2" r="30" fill="#facc15"/>
+      <ellipse cx="0" cy="12" rx="22" ry="11" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+      <circle cx="-11" cy="-8" r="5" fill="#fff"/>
+      <circle cx="-11" cy="-8" r="2" fill="#0f172a"/>
+      <circle cx="11" cy="-8" r="5" fill="#fff"/>
+      <circle cx="11" cy="-8" r="2" fill="#0f172a"/>
+    </g>
+
+    <!-- Gem Sparkles -->
+    <polygon points="94,148 98,158 108,162 98,166 94,176 90,166 80,162 90,158" fill="#67e8f9"/>
+  </g>
+  <rect x="22" y="54" width="276" height="260" rx="14" fill="none" stroke="url(#frame)" stroke-width="1.6" stroke-opacity="0.78"/>
+
+  <rect x="108" y="299" width="104" height="22" rx="11" fill="#091a24" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="160" y="313.5" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" font-weight="800" letter-spacing="0.8" fill="#67e8f9">AR EXCLUSIVE</text>
+
+  <text x="24" y="346" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="800" fill="#f8fafc">Psykokwak d'Ondine</text>
+  <text x="24" y="366" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="500" fill="#94a3b8">Misty's Psyduck AR</text>
+  <line x1="24" y1="380" x2="296" y2="380" stroke="#334155" stroke-width="1"/>
+  <text x="24" y="401" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" fill="#67e8f9">小霞的可达鸭 宝石包7 307</text>
+  <text x="24" y="422" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="700" letter-spacing="0.4" fill="#fde047">CBB7C #307</text>
+  <text x="296" y="422" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="10" font-weight="600" fill="#64748b">Gem Pack Vol.7</text>
+</svg>

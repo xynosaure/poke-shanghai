@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 448" width="320" height="448">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b2219"/>
+      <stop offset="100%" stop-color="#070e0c"/>
+    </linearGradient>
+    <radialGradient id="gemGlow" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.42"/>
+      <stop offset="52%" stop-color="#0f766e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#07120e"/>
+    </radialGradient>
+    <clipPath id="artClip"><rect x="22" y="54" width="276" height="260" rx="14"/></clipPath>
+  </defs>
+
+  <rect width="320" height="448" rx="20" fill="url(#frame)"/>
+  <rect x="6" y="6" width="308" height="436" rx="15" fill="url(#cardBg)"/>
+
+  <rect x="22" y="20" width="92" height="22" rx="11" fill="#0d261d" stroke="#86efac" stroke-width="1"/>
+  <text x="68" y="34.5" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9.5" font-weight="800" letter-spacing="1" fill="#bbf7d0">S-CHINESE</text>
+  <rect x="228" y="20" width="70" height="22" rx="11" fill="#0f2626" stroke="#2dd4bf" stroke-width="1"/>
+  <text x="263" y="34.5" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="10" font-weight="800" letter-spacing="0.6" fill="#99f6e4">CBB2C</text>
+
+  <g clip-path="url(#artClip)">
+    <rect x="22" y="54" width="276" height="260" fill="url(#gemGlow)"/>
+    <polygon points="160,74 238,128 238,236 160,286 82,236 82,128" fill="none" stroke="#6ee7b7" stroke-opacity="0.28" stroke-width="1.5"/>
+
+    <!-- Stylized Leafeon Leaf Crown Emblem -->
+    <g transform="translate(160,186)">
+      <path d="M-24 -28 Q-68 -72 -42 -96 Q-14 -72 -8 -30 Z" fill="#10b981" stroke="#bbf7d0" stroke-width="1.2"/>
+      <path d="M24 -28 Q68 -72 42 -96 Q14 -72 8 -30 Z" fill="#10b981" stroke="#bbf7d0" stroke-width="1.2"/>
+      <path d="M0 -34 Q-22 -72 0 -92 Q22 -72 0 -34 Z" fill="#34d399"/>
+      <path d="M0 -84 L0 -34" stroke="#064e3b" stroke-width="2.5"/>
+      <ellipse cx="0" cy="18" rx="40" ry="34" fill="#fef3c7"/>
+      <path d="M-40 30 Q-16 64 0 64 Q16 64 40 30 Q18 46 0 46 Q-18 46 -40 30 Z" fill="#22c55e" opacity="0.8"/>
+      <circle cx="-15" cy="12" r="4.5" fill="#14532d"/>
+      <circle cx="15" cy="12" r="4.5" fill="#14532d"/>
+    </g>
+
+    <!-- Drifting Leaves -->
+    <path d="M68 158 Q82 146 92 162 Q78 172 68 158 Z" fill="#4ade80" opacity="0.7"/>
+    <path d="M228 214 Q246 202 254 220 Q238 232 228 214 Z" fill="#2dd4bf" opacity="0.7"/>
+  </g>
+  <rect x="22" y="54" width="276" height="260" rx="14" fill="none" stroke="url(#frame)" stroke-width="1.6" stroke-opacity="0.78"/>
+
+  <rect x="108" y="299" width="104" height="22" rx="11" fill="#091a15" stroke="#86efac" stroke-width="1.2"/>
+  <text x="160" y="313.5" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="9" font-weight="800" letter-spacing="0.8" fill="#bbf7d0">AR EXCLUSIVE</text>
+
+  <text x="24" y="346" font-family="system-ui,-apple-system,sans-serif" font-size="18.5" font-weight="800" fill="#f8fafc">Phyllali AR Exclu</text>
+  <text x="24" y="366" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="500" fill="#94a3b8">Leafeon Gem Pack AR</text>
+  <line x1="24" y1="380" x2="296" y2="380" stroke="#334155" stroke-width="1"/>
+  <text x="24" y="401" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="600" fill="#86efac">叶伊布 宝石包2 07 15/15</text>
+  <text x="24" y="422" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="700" letter-spacing="0.4" fill="#2dd4bf">CBB2C 07 15/15</text>
+  <text x="296" y="422" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="10" font-weight="600" fill="#64748b">Gem Pack Vol.2</text>
+</svg>

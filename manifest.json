@@ -1,0 +1,26 @@
+{
+  "name": "Pokémon SH Arbitrage",
+  "short_name": "PKM SH",
+  "description": "Arbitrage Pokémon S-Chinese terrain Shanghai : cotes Raw/PSA 10, Deal Checker instantané, franchise douanière 430 € et boutiques Shanghai.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+name: Update Prices & Deploy PWA
+
+on:
+  schedule:
+    # Tous les jours à 02:00 UTC = 10h00 heure de Shanghai (CST / UTC+8)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pkm-sh-pages-pipeline"
+  cancel-in-progress: false
+
+jobs:
+  update-prices:
+    name: Test, Scrape & Build Dataset
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run quantitative & filter unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run multi-source pricing & image optimization pipeline
+        run: python -m scripts.main
+
+      - name: Commit & push updated data.json and card visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json assets/cards/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(data): daily S-Chinese arbitrage update [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "No changes in data.json or assets/cards/."
+          fi
+
+      - name: Prepare static PWA bundle
+        run: |
+          mkdir -p _site
+          cp index.html styles.css app.js sw.js manifest.json data.json _site/
+          cp -r assets _site/assets
+          touch _site/.nojekyll
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+  deploy-pages:
+    name: Deploy to GitHub Pages
+    needs: update-prices
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy artifact to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
