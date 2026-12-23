@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PKM SH — Arbitrage Pokémon S-Chinese (Shanghai)
+   [PKM] XYNO — Arbitrage Pokémon S-Chinese (Shanghai)
    Vanilla JS ES6+, Zero CDN, Offline-First PWA, XSS-Safe
    ========================================================================== */
 
@@ -1126,7 +1126,7 @@
 
       <!-- Boutons d'action -->
       <div class="modal-actions-grid">
-        ${JIHUANSHE_IMAGES[card.id] ? '<button type="button" class="btn btn-primary btn-full" id="modal-jihuanshe-btn">Voir prix Chine (集换社) (azy c'est un peu bof ce module, faut que je revoit ca)</button>' : ''}
+        ${JIHUANSHE_IMAGES[card.id] ? '<button type="button" class="btn btn-primary btn-full" id="modal-jihuanshe-btn">Voir prix Chine (集换社) (azy c’est un peu bof ce module, faut que je revoit ca)</button>' : ''}
         <button type="button" class="btn btn-secondary" id="modal-copy-query-btn">Copier la recherche</button>
         <button type="button" class="btn btn-blue" id="modal-open-check-btn">Tester dans Check</button>
       </div>
@@ -2300,7 +2300,7 @@
         s.textContent = 'Verdict instantané avec frais revente -12 % inclus';
         s.classList.remove('hidden');
       }
-      document.title = 'PKM SH — Arbitrage (Pro)';
+      document.title = '[PKM] XYNO — Arbitrage (Pro)';
     } else {
       const filterStrip = document.getElementById('filter-strip');
       if (filterStrip) {

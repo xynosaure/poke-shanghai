@@ -5,5 +5,5 @@
   <line x1="50" y1="90" x2="142" y2="90" stroke="#f2f3f5" stroke-width="8"/>
   <circle cx="96" cy="90" r="14" fill="#1b1d22" stroke="#f2f3f5" stroke-width="7"/>
   <circle cx="96" cy="90" r="5" fill="#c4b08a"/>
-  <text x="96" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#a1a6b0">PKM SH</text>
+  <text x="96" y="162" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" letter-spacing="1.2" fill="#a1a6b0">[PKM] XYNO</text>
 </svg>
