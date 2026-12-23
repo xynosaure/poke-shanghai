@@ -1,5 +1,5 @@
 /* Service Worker — Pokémon SH Arbitrage (Zero CDN / Offline-First Shanghai PWA) */
-const CACHE_NAME = 'pkm-sh-v13';
+const CACHE_NAME = 'pkm-sh-v14';
 const DATA_TIMEOUT_MS = 3000;
 
 const CARD_IDS = [

@@ -1126,7 +1126,7 @@
 
       <!-- Boutons d'action -->
       <div class="modal-actions-grid">
-        ${JIHUANSHE_IMAGES[card.id] ? '<button type="button" class="btn btn-primary btn-full" id="modal-jihuanshe-btn">Voir prix Chine (集换社)</button>' : ''}
+        ${JIHUANSHE_IMAGES[card.id] ? '<button type="button" class="btn btn-primary btn-full" id="modal-jihuanshe-btn">Voir prix Chine (集换社) (azy c'est un peu bof ce module, faut que je revoit ca)</button>' : ''}
         <button type="button" class="btn btn-secondary" id="modal-copy-query-btn">Copier la recherche</button>
         <button type="button" class="btn btn-blue" id="modal-open-check-btn">Tester dans Check</button>
       </div>
