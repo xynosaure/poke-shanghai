@@ -2218,6 +2218,22 @@
   // =========================================================================
   // INIT
   // =========================================================================
+  function updateFossardClock() {
+    const el = document.getElementById('header-fossard');
+    if (!el) return;
+    try {
+      const formatted = new Intl.DateTimeFormat('fr-FR', {
+        timeZone: 'Europe/Paris',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false
+      }).format(new Date()).replace(':', 'h');
+      el.textContent = `* ${formatted} au Fossard`;
+    } catch (_) {
+      el.textContent = '';
+    }
+  }
+
   function init() {
     if (IS_PRO_MODE) {
       const t = document.getElementById('check-section-title');
@@ -2246,6 +2262,8 @@
       }
     }
     state.purchases = loadPurchases();
+    updateFossardClock();
+    setInterval(updateFossardClock, 30000);
     bindEvents();
     renderSpots();
     renderCustomsUI();

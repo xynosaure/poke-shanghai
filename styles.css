@@ -147,6 +147,13 @@ img {
   gap: 8px;
 }
 
+.header-fossard {
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--text-muted);
+  text-align: right;
+}
+
 .brand-group {
   display: flex;
   align-items: center;
